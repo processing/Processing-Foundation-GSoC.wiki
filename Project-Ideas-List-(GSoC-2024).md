@@ -4,17 +4,17 @@ For all of our projects, it's incredibly important that things are kept as simpl
 
 In addition to this list, we track specific bugs and enhancements via github issues:
 * [Processing](https://github.com/processing/processing/issues) / [Processing documentation](https://github.com/processing/processing-docs/issues)
-* [p5.js](https://github.com/processing/p5.js/issues) / [p5.js documentation](https://github.com/processing/p5.js-website/issues), [p5.js web editor](https://github.com/processing/p5.js-web-editor)
+* [p5.js](https://github.com/processing/p5.js/issues) / [p5.js documentation](https://github.com/processing/p5.js-website/issues), [p5.js web editor](https://github.com/processing/p5.js-web-editor/issues)
 * [Processing for Android](https://github.com/processing/processing-android/issues)
 * [processing.py](https://github.com/jdf/processing.py/issues) / [processing.py documentation](https://github.com/kazimuth/processing-py-site/issues)
 
 In particular, you might take a look through all of the issues tagged "enhancement" or "help wanted" in the [Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+), and [p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+) repos.
 
-## Summer 2023
+## Summer 2024
 
 The Processing Foundation works each summer with students who are interested in contributing to open source. 
 
-Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2023. Here is how to apply.
+Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2024. Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/programs/2023/organizations/processing-foundation)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
