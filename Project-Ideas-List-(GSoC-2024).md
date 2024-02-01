@@ -1,3 +1,13 @@
+# About the Processing Foundation
+
+Our mission at the Processing Foundation is to promote software learning within the arts, artistic learning within technology-related fields, and to celebrate the diverse communities that make these fields vibrant, liberatory, and innovative. Our goal is to support people of all backgrounds in learning how to program and make creative work with code, especially those who might not otherwise have access to tools and resources. We also believe that some of the most radical futures and innovative technologies are being built by communities that have been pushed to the margins by dominant tech. 
+
+For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. We aim to make our work accessible to everyone, especially those new to coding or looking to get things done. Instead of adding complex features for experts, we focus on making everyday tasks easier for as many people as possible. Keep these values in mind when writing your proposal and you'll greatly increase your chances to get selected by the Processing Foundation for the GSoC program.
+
+The Processing Foundation works each summer with first time open-source contributors. For more information about the Google Summer of Code program please see our [README](https://github.com/processing/Processing-Foundation-GSoC/), and if you want to learn more about the Processing Foundation itself, see https://processingfoundation.org/
+
+# Project ideas
+
 Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org) (and other Python implementations, [p5py](https://p5.readthedocs.io) and [py5](https://py5coding.org/)), and/or [Processing for ARM](https://pi.processing.org).
 
 In addition to this list, we track specific bugs and enhancements via github issues:
@@ -7,16 +17,6 @@ In addition to this list, we track specific bugs and enhancements via github iss
 * [processing.py](https://github.com/jdf/processing.py/issues) / [processing.py documentation](https://github.com/kazimuth/processing-py-site/issues)
 
 In particular, you might take a look through all of the issues tagged "enhancement" or "help wanted" in the [Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+), and [p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+) repos.
-
-## About the Processing Foundation
-
-Our mission at the Processing Foundation is to promote software learning within the arts, artistic learning within technology-related fields, and to celebrate the diverse communities that make these fields vibrant, liberatory, and innovative. Our goal is to support people of all backgrounds in learning how to program and make creative work with code, especially those who might not otherwise have access to tools and resources. We also believe that some of the most radical futures and innovative technologies are being built by communities that have been pushed to the margins by dominant tech. 
-
-For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. We aim to make our work accessible to everyone, especially those new to coding or looking to get things done. Instead of adding complex features for experts, we focus on making everyday tasks easier for as many people as possible. Keep these values in mind when writing your proposal and you'll greatly increase your chances to get selected by the Processing Foundation for the GSoC program.
-
-The Processing Foundation works each summer with first time open-source contributors. For more information about the Google Summer of Code program please see our [README](https://github.com/processing/Processing-Foundation-GSoC/), and if you want to learn more about the Processing Foundation itself, see https://processingfoundation.org/
-
-# Project ideas
 
 ## 🌸 p5.js
 
