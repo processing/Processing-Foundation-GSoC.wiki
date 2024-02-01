@@ -8,7 +8,7 @@ For more information about the Google Summer of Code program please see our [REA
 
 # Project ideas
 
-Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org) (and other Python implementations, [p5py](https://p5.readthedocs.io) and [py5](https://py5coding.org/)), and/or [Processing for ARM](https://pi.processing.org).
+This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org) (and other Python implementations, [p5py](https://p5.readthedocs.io) and [py5](https://py5coding.org/)), and/or [Processing for ARM](https://pi.processing.org).
 
 In addition to this list, we track specific bugs and enhancements via github issues:
 * [Processing](https://github.com/processing/processing/issues) / [Processing documentation](https://github.com/processing/processing-docs/issues)
