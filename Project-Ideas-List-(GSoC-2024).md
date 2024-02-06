@@ -179,18 +179,6 @@ We have launched 4 iterations of [curated showcase](https://showcase.p5js.org/) 
 
 ## 💕 p5.js Web Editor
 
-
-### Mobile/Responsive Design Implementation
-Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1e50e0632c3) for mobile/responsive views that have not yet been implemented. This project would consist of implementing a subset of these views.
-* Should the focus be on sharing, editing, or both?
-* What does a simplified version of the editor look like that works on mobile?
-* What are iterative steps to get here?
-* Offline mode could help with this.
-* **Expected Outcomes**: Improved functionality of web editor on tablets and phones
-* **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
-* **Possible Mentors**: Shuju Lin, Linda Paiste, Austin Slominski
-* **Difficulty**: Intermediate
-
 ### Asset Uploading Improvements
 The web editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
 * [p5.js-web-editor#375](https://github.com/processing/p5.js-web-editor/issues/375) - upload files by dragging them anywhere in the editor
@@ -202,18 +190,18 @@ The web editor supports the usage of images, videos, and other assets. There are
 * **Possible Mentors**: Rachel Lim, Austin Slominski
 * **Difficulty**: Intermediate
 
+### Mobile Experience Improvements
+* **Expected Outcomes**: Improved functionality of web editor on tablets and phones
+* **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
+* **Possible Mentors**: Shuju Lin, Linda Paiste, Dewansh Thakur
+* **Difficulty**: Intermediate
+
+
 ### Internationalization and Localization 
 Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
 * **Expected Outcomes**: Integration of a React internationalization library, and addition of one translation
 * **Skills Required**: JavaScript, HTML, React, Github
 * **Possible Mentors**: Rachel Lim
-* **Difficulty**: Intermediate
-
-### Add Ability to Make Sketches Private
-Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
-* **Expected Outcomes**: a public/private switch for all sketches
-* **Skills Required**: JavaScript, HTML, CSS, Github
-* **Possible Mentors**: Rachel Lim, Aren Davey
 * **Difficulty**: Intermediate
 
 ### Accessibility
@@ -224,19 +212,11 @@ Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js
 * **Difficulty**: Intermediate
 
 
-### Contributor Experience Improvements
-* Design principles document, as reference [p5.js design principles](https://github.com/processing/p5.js/edit/master/developer_docs/design_principles.md)
-* Issue label management
-* Developer/Designer Outreach
-* File Structure Documentation
-* **Possible Mentors**: Paula Isabel Signo
-* **Difficulty**: Easy to Intermediate
-
 ### Adding Test Coverage
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
 * **Expected Outcomes**: Testing files added to web editor repository
 * **Skills Required**: JavaScript, HTML, CSS, Github
-* **Possible Mentors**: Rachel Lim
+* **Possible Mentors**: Rachel Lim, Linda Paiste
 * **Difficulty**: Intermediate
 
 
