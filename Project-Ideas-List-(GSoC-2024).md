@@ -229,6 +229,18 @@ Processing has a extensive community of users, with 250,000 unique users every m
 
 For more information on how to contribute to the Processing project, read our [Contribution guidelines](https://github.com/processing/processing4/blob/main/CONTRIBUTING.md).
 
+### Add "Open in Processing" link to code examples
+**Problem description:** It can be time-consuming and confusing for users to manually copy and paste each tab of an example into the PDE and ensure that all required assets (e.g., images, fonts) are present. We want visitors to the website to be able to run the examples in the Processing Development Environment (PDE) simply by clicking an "Open in Processing" link. 
+**Solution:**Since Processing ([4.2](https://github.com/processing/processing4/releases/tag/processing-1292-4.2)), it is possible to link to `.pdex` and `.pdez` files to run sketches and install libraries immediately in the PDE. The examples and reference sections of the processing.org website will need to be updated to take advantage of this feature. In addition to changes to the website itself, this will involve creating a GitHub automation to generate the `.pdez` files for the examples.
+* **Skills Required:** Knowledge of GitHub workflows and React. Familiarity with Java/Processing is a plus.
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** Intermediate
+
+See the following issues:
+https://github.com/processing/processing-website/issues/446
+https://github.com/processing/processing-website/issues/445
+
 ### Improving the Library Contribution Workflow for Processing
 This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
 * **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
