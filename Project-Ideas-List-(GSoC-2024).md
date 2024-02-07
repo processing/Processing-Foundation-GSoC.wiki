@@ -245,7 +245,7 @@ https://github.com/processing/processing-website/issues/445
 This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
 * **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
 * **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
-* **Possible Mentors:** Elie Zananiri
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** 175 hours
 * **Difficulty:** Intermediate
 
@@ -255,7 +255,7 @@ This project aims to improve the library contribution workflow for Processing by
    * A Pull Request or github repository with library code, examples, and documentation.
    * Packaging and release of library via the Processing contributions manager 
 * **Skills Required:** Java Development
-* **Possible Mentors:** Andres Colubri
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -266,7 +266,7 @@ Many Android developers have moved to the [Kotlin language](https://kotlinlang.o
 * **Expected Outcomes:**
    * A pull request to the Processing for Android repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Aditya Rana
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
@@ -275,7 +275,7 @@ The Android SDK includes an [API](https://developer.android.com/develop/ui/views
 * **Expected Outcomes:**
    * A GitHub repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri / Aditya Rana
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
@@ -288,7 +288,7 @@ However, none of these projects have been updated recently, so it would be very 
 * **Expected Outcomes:**
    * A GitHub repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri / Aditya Rana
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
