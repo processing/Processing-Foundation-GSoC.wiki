@@ -229,14 +229,6 @@ Processing has a extensive community of users, with 250,000 unique users every m
 
 For more information on how to contribute to the Processing project, read our [Contribution guidelines](https://github.com/processing/processing4/blob/main/CONTRIBUTING.md).
 
-### Friendlier Error Messages for Processing
-The goal of this project is to improve the error messages for Processing, making it more user-friendly, similar to the p5.js Friendly Error System (FES). The [current system for catching and rewriting error messages](https://github.com/processing/processing4/blob/main/java/src/processing/mode/java/preproc/PreprocessIssueMessageSimplifier.java) in Processing could be more expansive and this project aims to address that.
-* **Expected Outcomes:** An improved error messaging system in Processing that is more user-friendly and provides more informative error messages.
-* **Skills Required:** Knowledge of Java and some technical writing ability.
-* **Possible Mentor:** Sam Pottinger
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** Intermediate
-
 ### Improving the Library Contribution Workflow for Processing
 This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
 * **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
@@ -244,16 +236,6 @@ This project aims to improve the library contribution workflow for Processing by
 * **Possible Mentors:** Elie Zananiri
 * **Expected Size of Project:** 175 hours
 * **Difficulty:** Intermediate
-
-### Cross-platform mobile dev in Dart (Flutter mode)
-This could build upon the [proof-of-concept Dart package](https://github.com/codeanticode/p5.dart) by Andres Colubri that implements a few functions from the Processing API.
-* **Expected Outcomes:**
-   * A github repository with code, examples, and documentation.
-   * Packaging and release of mode via the Processing contributions manager 
-* **Skills Required:** Dart Development
-* **Possible Mentors:** Andonaq Grozdani
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** advanced
 
 ### Update the Shader mode for Processing4
 * A [mode to code GLSL shaders in the PDE](https://github.com/Izza11/shader-mode) was created by [Izza Tariq](https://github.com/Izza11) but it hasn't been updated to work with Processing4.
@@ -298,145 +280,10 @@ However, none of these projects have been updated recently, so it would be very 
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
-### New VR library (Android Mode)
-As noted in [this issue](https://github.com/processing/processing-android/issues/723), the VR library in the Android mode is currently broken because Google stopped maintaining the original Google VR SDK. Google created a new SDK to support VR but in a much more limited fashion with the [Cardboard SDK for Android NDK](https://developers.google.com/cardboard/develop/c/quickstart), but using this SDK would require a substantial amount of work to make it accessible through the mode so it can replicate the functionality offered by the VR library.
-* Expected Outcomes:
-   * A GitHub repository with code, examples, and documentation.
-* Skills Required: Java/Kotlin Development
-* Possible Mentors: Andres Colubri / Aditya Rana
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate or advanced
-
-### AR image markers (Android Mode)
-Image markers are an important feature of AR applications, and Google’s ARCore [supports them](https://developers.google.com/ar/develop/augmented-images). It should not be too difficult to add this into the AR library.
-* **Expected Outcomes:**
-   * A GitHub repository with code, examples, and documentation.
-* **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri / Aditya Rana
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** beginner or intermediate
-
 ### Other Android ideas
-
-#### APDE updates
-APDE (Android Processing Development Environment) is a quite popular Processing IDE for creating and running sketches on Android devices (more than 100K downloads on [Google Play](https://play.google.com/store/apps/details?id=com.calsignlabs.apde&pli=1)). It would be neat to work with APDE’s author to make sure it remains in sync with the latest version of the mode and core libraries.
 
 #### Processing for Android website translations
 The Processing for Android [website](https://android.processing.org/) is available at this moment in Spanish and English, so translations into other languages are needed. The Android mode's UI is in English, but recent work has been made recently to put all the message strings in a [separate language file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties) to facilitate translation of the UI into other languages.
 
 #### New Processing for Android tutorials
 Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
-
-## 🐍 Processing Python
-
-### Native Python and Processing (p5py)
-We have started work on [a native (C Python) version of
-Processing](https://github.com/p5py/p5). While it doesn't have the
-advantage of library support that we get from the current Jython-based
-implementation, it opens up other ways to extend Processing with
-Python's syntax, features (numpy, scipy), and considerable base of
-support. This has been developed by Abhik Pal, Arihant Parsoya, Mark Zhang and Tushar Gupta
-during the Google Summer of Code 2017, 2018, 2019, 2020 and 2022. We hope to make
-additional progress in 2023.
-
-* **Expected Outcomes:** Add missing features to bring it on par with
-  Processing (Java) API, performance improvements and optimizations
-  especially on Mac/Linux, code examples and documentation. In
-  particular, we would like to focus work on:
- 
-  * Skia was integrated as an experimental backend renderer [(Work Report)](https://github.com/p5py/p5/blob/master/project-wrapups/summer-fellow-2022-wrapup/tushar-processing-summer-fellow-2022-product-work-report.md) which can now be used to implement the missing APIs for 2D sketches.
-  * Refactor whole docs to update examples for new API changes and missing doc examples for Skia Renderer. [(Integrating Skia milestone)](https://github.com/p5py/p5/milestone/4)
-  * Improving font support.
-  * Investigate porting popular Processing libraries to p5py. For
-    instance, adding video and audio support, GUI support using tkinter, etc. You can refer to p5.js ecosystem for ideas.
-  * Fixing existing [issues](https://github.com/p5py/p5/issues)
-  * Adding type-hints for the library
-  * Adding a unit testing suite for each module
-  * Any other ideas are also welcome!
-
-* **References:**
-    * [p5py](https://github.com/p5py/p5)
-    * Google Summer of Code work reports:
-    [2017](https://abhikpal.github.io/blog/2017/08/27/p5-google-summer-of-code-progress-report),
-    [2018](https://p5.readthedocs.io/en/latest/releasenotes/0.5.0.html),
-    [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html),
-    [2020](https://p5.readthedocs.io/en/latest/releasenotes/0.7.0-0.7.1.html),
-    [2022](https://p5.readthedocs.io/en/latest/releasenotes/0.8.x.html)
-
-
-* **Skills Required:** Python, OpenGL
-* **Possible Mentors:** Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** advanced
-
-### Processing for Python 3.8+ with JPype (py5)
-
-[py5](https://py5coding.org/) is a new version of Processing for Python 3.8+. It makes the Java Processing jars available to the CPython interpreter using [JPype](https://github.com/jpype-project/jpype). It can do just about everything Processing can do, except with Python instead of Java code.
-
-The goal of py5 is to create a new version of Processing that is integrated into the Python ecosystem. Built into the library are thoughtful choices about how to best get py5 to work with other popular Python libraries such as numpy or Pillow.
-
-#### Develop and Organize py5 Example Code
-
-* Expected Outcomes:
-  * Provide py5 example code to users through the py5 Thonny Extension plugin. This project idea has two parts:
-    * Add an interface to the Thonny extension plugin that has similar functionality as the Processing PDE’s example code interface
-    * Organize and expand upon the existing py5 example code to create a comprehensive collection of example code for coders of all skill levels
-* Skills Required: Python coding & basic knowledge of py5
-* Possible Mentors: [@villares](http://github.com/villares) & [@hx2A](http://github.com/hx2A)
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: Intermediate
-
-* **References:**
-  * [py5 official documentation](https://py5coding.org/)
-  * [Large collection of Processing Python mode examples being converted to py5](https://github.com/villares/py5examples/tree/processing-python-mode-examples/examples-from-Processing-Python-mode)
-
-## 🦅 Swift Processing
-
-> This project is looking for a mentor! If you are interested to become a GSoC mentor, please reach out on the [Processing Foundation Forum](https://discourse.processing.org/).
-
-Swift Processing is an iOS Swift Package that brings the joy of Processing into the world of Swift iOS. It aspires to demystify the app development experience and give creative coders the ability to create their own experiences on the iPhone.
-
-### Tutorial / Example Content
-
-Swift Processing is in its early stages of development and would benefit from more tutorial and example content being created to showcase what can be accomplished using the package. 
-
-* **Requirements:** Access to Mac hardware suitable for iOS development
-* **Skills Required:** Swift
-* **Possible Mentors:** [TBD]
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** Beginner / Intermediate 
-
-
-### Library Development 
-
-Swift Processing is in its early stages of development and has a growing set of issues being organized through GitHub. https://github.com/jjkaufman/SwiftProcessing/issues 
-
-Additionally, beginner friendly abstractions for native iOS APIs could be created within Swift Processing to give creative coders new tools in the sketch environment. https://developer.apple.com/documentation
-
-* **Requirements:** Access to Mac hardware suitable for iOS development
-* **Skills Required:** iOS Development 
-* **Possible Mentors:** [TBD]
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** Beginner / Intermediate 
-
-
-# 👷‍♀️ Ongoing Projects
-
-## Processing
-
-### OpenGL Ideas
-* Central repository of shaders, ideally linked with the editor. We could also incorporate support for a shader interoperability spec, such as the [Interactive Shader Format](https://www.interactiveshaderformat.com/), which would allow Processing users to share shaders with other applications for creation of interactive graphics. 
-* A new shader tutorial. The [original PShader tutorial](http://web.archive.org/web/20210417130804/https://processing.org/tutorials/pshader/) by Andres Colubri was not included on the new website because it wasn't up to date.
-* An advanced shader tutorial following the introductory one is also needed.
-* A library for advanced shaders (lighting, geometry, tessellation), that handles the low-level stuff. Right now it is possible to create geometry or tessellation shaders by using the [GL3/GL4 API](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde), but would be nice if that could be handled automatically by this hypothetical library. Also integration with the repository suggested above would be neat.
-* A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
-
-### Libraries
-* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [Libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
-
-### Tools for the Processing Development Environment (PDE)
-* There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
-    
-### Smaller, Isolated Projects and Fixes
-There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
