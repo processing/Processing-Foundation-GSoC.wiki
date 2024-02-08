@@ -206,6 +206,7 @@ We have a few issues related to improving the mobile experience of the p5.js edi
 
 
 ### Accessibility
+Some steps that would need to be completed here would look like: 
 * Reviewing current state of application for keyboard users
 * Color contrast review (there are some open issues)
 * Addressing select open accessibility-related issues, which can be found within [the 'Accessibility' tag](https://github.com/processing/p5.js-web-editor/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aaccessibility) within the repository. 
@@ -221,7 +222,7 @@ Currently the framework exists for adding tests, using [Enzyme](https://airbnb.i
 * **Difficulty**: Intermediate
 
 ### UI Updates to the About Modal
-Currently, the About Modal 
+Details are TBD. 
 * **Expected Outcomes**: Implementing the updated designs for the 'About' Modal. 
 * **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
 * **Possible Mentors**: TBD
