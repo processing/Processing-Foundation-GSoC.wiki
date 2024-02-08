@@ -31,7 +31,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, Aren Davey
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -40,7 +40,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss, So Sun Park, Aren Davey
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -49,7 +49,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kevin Yeh, Paula Isabel Signo
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -58,7 +58,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Events` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, Tanvi Kumar 
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -67,21 +67,19 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Nick Briz, Aren Davey
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Improve Friendly Error System (FES) and documentation (High Priority!)
-The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. You can read more about p5.js Friendly Error System in this [contributor doc](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md).This project would involve improving the FES code and documentation. This might mean things like:
+### Resolve Issues / Fix Bugs on `Friendly Error` Issues  (High Priority!)
+We highly recommend selecting several open issues tagged with "[`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22)" and packaging them together as a GSoC proposal, eg. [Issue #5646](https://github.com/processing/p5.js/issues/5646): httpGet does not show FES message
 
-1. Resolve Issues / Fix Bugs on [`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) Issues  (High Priority!): We highly recommend selecting several open issues tagged with "[`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22)" and packaging them together as a GSoC proposal
-2. New FES features (Low priority!): Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES. 
-
-* **Expected Outcomes:** Improvement of p5.js FES and documentation
+* **Expected Outcomes:** Improvement of p5.js `Friendly Error` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Alm Chung, Nick Briz
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
+
 
 ### Improving p5.js WebGL/3D functionality (High Priority!)
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
@@ -93,88 +91,20 @@ These are just examples to help kickstart the creative process but we welcome pr
 
 * **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski, So Sun Park
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
-### Support `beginContour`/`endContour` in p5.js WebGL mode (High Priority!)
-
-In p5's 2D mode, one can use `begin`/`endContour()` to draw shapes with holes in them, such as the glyphs of fonts. [This currently is not implemented in WebGL mode.](https://github.com/processing/p5.js/issues/5946) Inside the WebGL rendering system, libtess is already used to turn complex shapes into triangles for rendering in `beginShape(TESS)` mode, but p5 does not yet provide users with a way to give libtess shapes with inner contours.
-
-* **Expected Outcomes:** Implementation of `beginContour` and `endContour` that works with WebGL's `beginShape` modes
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** intermediate
-
-### Support shader-based filters in p5.js (High Priority!)
-
-Currently, p5's filters work by looping through each pixel on the screen. [By using shaders, each pixel can be calculated in parallel, speeding up filters significantly.](https://github.com/processing/p5.js/issues/4820) With more students learning from home on modest hardware, this will help make this functionality more accessible. In Processing Java, [one can call `filter()` with a custom shader.](https://processing.org/reference/filter_.html) Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, and let us replace our current set of filters with [faster, shader-based implementations.](https://github.com/aferriss/p5jsShaderExamples/tree/gh-pages/4_image-effects)
-
-* **Expected Outcomes:** Implementation of `filter(yourShader)`, and time permitting, integration of [existing shader implementations of existing filters](https://github.com/aferriss/p5jsShaderExamples)
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
-* **Expected Size of Project:** 350 hours
-* **Difficulty:** advanced
 
 ### Add the ability to create `p5.Geometry` using existing drawing commands (High Priority!)
 When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is processed every frame. Unfortunately, this can slow down sketches on mobile and on other more modest hardware. Builtin shapes and imported 3D models create and reuse `p5.Geometry` for efficiency, and using it can speed up sketches significantly (e.g. from [4fps](https://editor.p5js.org/davepagurek/sketches/Pi1MOzCFR) to [60fps](https://editor.p5js.org/davepagurek/sketches/yhw5_lUsM).) [If we provide a way to create these that is as easy to use as `beginShape`](https://github.com/processing/p5.js/issues/5393), sketches will be able to run on more people's computers and more people will be able to access them. [We have a proof-of-concept library to test this idea out](https://github.com/davepagurek/p5.buildGeometry) which could be integrated into p5.
 
 * **Expected Outcomes:** Implementation of methods to create
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
+* **Possible Mentors:** TBD
 * **Expected Size of Project:** 350 hours
 * **Difficulty:** intermediate, advanced
 
-
-### Expanding p5.js accessible outputs (High Priority!)
-We would like to build on the current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand on sketch outputs that are accessible by screen reader users. Support in any of the following areas is desired: improve description function outputs, add a feature to allow easy download of canvas graphics as SVG (for creating tactile graphics & other manipulatives), support whole canvas meaning-making by including information about the relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), and/or extend library-generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences. We highly recommend selecting several open issues tagged with "[`Area:Accessibility`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AAccessibility)" and packaging them together as a GSoC proposal.(High Priority!)
-* **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
-* **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
-* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
-
-### Web Accessibility on p5js.org and documentation (High Priority!)
-We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revise accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, as well as test, refine, and document the new alt-text features
-* **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of the p5 website.
-* **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, Paula Isabel Signo
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** beginner, intermediate
-
-### Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (Medium Priority!)
-We want to explore how existing machine learning frameworks could help create a prototype or add-on to p5.js with functions that generate screen-reader-accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader-accessible library-generated descriptions. 
-* Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
-* Skills Required: JavaScript, HTML, GitHub version control & user testing.
-* Possible Mentors: Claire Kearney-Volpe
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate, advanced
-
-### Continued development of p5.js Teach page (Low Priority!)
-We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabi and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website. _**Note: This is a low priority project this year.**_
-* **Expected Outcomes:** Update of p5js.org Teach page, with a focus on enhancing the following, but not limited to: 1) accessibility to teaching resources, 2) teacher & learner engagements (e.g. teach case [submission form](https://docs.google.com/forms/d/e/1FAIpQLSei8yHX2BROMnMQeZT_tsSXJOH13TPRG6CB4GVHH1oL1hzkZg/viewform)), 3) workflow for maintenance among and beyond Teach page stewards ([@Gracia-zhang](https://github.com/Gracia-zhang), [@SarveshLimaye](https://github.com/SarveshLimaye))
-* **Possible Mentor:** Inhwa Yeom
-* **Skills Required:** JavaScript, HTML, CSS, GitHub version control & user testing.
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
-
-
-### Continued development of p5.js Showcase (Low Priority!)
-We have launched 4 iterations of [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating a theme, an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the write-up by [Annie Zheng](https://medium.com/@ProcessingOrg/google-summer-of-code-2022-wrap-up-post-cb64caa840f0), write-up by [Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), write-up by [Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), and write-up by [Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing? _**Note: This is a low priority project this year.**_
-* **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
-* **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Tanvi Kumar, and TBD
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate
-
-### Improve p5.xr library (Low Priority!)
-[p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. The WebXR API and device/browser support is always changing with the promise of iOS support finally arriving in 2023. Currently, the project only supports VR on Android and VR Devices (Quest, Vive, etc). AR is limited to Android/Chrome devices. The project would benefit from new core features. Some examples: adding an anchor feature for AR, adding a tensorflow-based cross-browser image tracking feature, developing a new interaction feature for VR controllers, adding OVR Multiview support to VR mode, creating a 3D sound engine, or adding A11y features for XR. This list is in no way exhaustive so feel free to propose something that you are personally interested in even if you don't see it here. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support) _**Note: This is a low priority project this year.**_
-* **Expected Outcomes:** Improvement to the p5.xr library through the implementation of additional features and/or performance enhancements.
-* **Skills Required:** JavaScript, Github, Node, WebGL, GLSL
-* **Possible Mentors:** Stalgia Grigg
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** advanced
 
 
 ## 💕 p5.js Web Editor
