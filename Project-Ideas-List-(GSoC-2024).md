@@ -30,7 +30,7 @@ _**When proposing p5.js projects, please read through our [access statement](htt
 
 You can use the GSoC [proposal template](https://cyber.harvard.edu/gsoc/Application_Template) from Berkman Klein Center as reference.
 
-### Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Area:Core` Issues
 We highly recommend selecting several open issues tagged with "[`Area:Core`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" and packaging them together as a GSoC proposal, eg. [Issue #3156](https://github.com/processing/p5.js/issues/3156): Confusion between .elt and .canvas.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
@@ -39,7 +39,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Area:Image` Issues
 We highly recommend selecting several open issues tagged with "[`Area:Image`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)" and packaging them together as a GSoC proposal, eg. [Issue #4535](https://github.com/processing/p5.js/issues/4535): Capture starts with wrong dimensions + get() on demand pauses it.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
@@ -48,7 +48,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Area:Typography` Issues
 We highly recommend selecting several open issues tagged with "[`Area:Typography`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)" and packaging them together as a GSoC proposal, eg. [Issue #3354](https://github.com/processing/p5.js/issues/3354): Support 'justified' alignment as an option for textAlign.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
@@ -57,7 +57,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Resolve Issues / Fix Bugs on `Area:Events` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Area:Events` Issues
 We highly recommend selecting several open issues tagged with "[`Area:Events`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AEvents)" and packaging them together as a GSoC proposal, eg. [Issue #4223](https://github.com/processing/p5.js/issues/4223): Mouse/touch event handling bug.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Events` code and documentation
@@ -66,7 +66,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Resolve Issues / Fix Bugs on `Area:Color` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Area:Color` Issues
 We highly recommend selecting several open issues tagged with "[`Area:Color`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AColor)" and packaging them together as a GSoC proposal, eg. [Issue #5654](https://github.com/processing/p5.js/issues/5654): Issue with color blending when there is alpha involved.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
@@ -75,40 +75,23 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Resolve Issues / Fix Bugs on `Friendly Error` Issues  (High Priority!)
+### Resolve Issues / Fix Bugs on `Friendly Error` Issues
 We highly recommend selecting several open issues tagged with "[`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22)" and packaging them together as a GSoC proposal, eg. [Issue #5646](https://github.com/processing/p5.js/issues/5646): httpGet does not show FES message
 
 * **Expected Outcomes:** Improvement of p5.js `Friendly Error` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate
+* **Difficulty:** intermediate, advanced
 
+### Resolve Issues / Fix Bugs on `Area:WebGL` Issues
+We highly recommend selecting several open issues tagged with "[`Area:WebGL`](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl)" and packaging them together as a GSoC proposal, eg. [Issue #5156](https://github.com/processing/p5.js/issues/5156): large webGL canvases draw at unpredictable locations
 
-### Improving p5.js WebGL/3D functionality (High Priority!)
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
-* **Resolve Issues / Fix Bugs on [`Area:WebGL`](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl) Issues  (High Priority!)**: We highly recommend selecting several open issues tagged with "[`Area:WebGL`](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl)" and packaging them together as a GSoC proposal
-* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
-* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
-
-These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests. You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md).
-
-* **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Expected Outcomes:** Improvement of p5.js `Area:WebGL` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
-
-
-### Add the ability to create `p5.Geometry` using existing drawing commands (High Priority!)
-When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is processed every frame. Unfortunately, this can slow down sketches on mobile and on other more modest hardware. Builtin shapes and imported 3D models create and reuse `p5.Geometry` for efficiency, and using it can speed up sketches significantly (e.g. from [4fps](https://editor.p5js.org/davepagurek/sketches/Pi1MOzCFR) to [60fps](https://editor.p5js.org/davepagurek/sketches/yhw5_lUsM).) [If we provide a way to create these that is as easy to use as `beginShape`](https://github.com/processing/p5.js/issues/5393), sketches will be able to run on more people's computers and more people will be able to access them. [We have a proof-of-concept library to test this idea out](https://github.com/davepagurek/p5.buildGeometry) which could be integrated into p5.
-
-* **Expected Outcomes:** Implementation of methods to create
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** TBD
-* **Expected Size of Project:** 350 hours
-* **Difficulty:** intermediate, advanced
-
 
 
 ## 💕 p5.js Web Editor
