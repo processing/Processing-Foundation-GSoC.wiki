@@ -179,36 +179,37 @@ We have launched 4 iterations of [curated showcase](https://showcase.p5js.org/) 
 
 ## 💕 p5.js Web Editor
 
+### Internationalization and Localization 
+The editor currently has several translations and translation-related issues, which can be found within [the 'Translations' tag](https://github.com/processing/p5.js-web-editor/issues?q=is%3Aissue+is%3Aopen+translations+label%3Atranslation) in the repository. A new translation could potentially be added, but we're hoping to have some feedback on translations that have been submitted already, or suggestions on how they can be maintained. 
+* **Expected Outcomes**: Reviewing current translations that have been submitted for the p5.js Editor. One translation could potentially be added. 
+* **Skills Required**: JavaScript, HTML, Github
+* **Possible Mentors**: Rachel Lim, Linda Paiste
+* **Difficulty**: Beginner
+
 ### Asset Uploading Improvements
-The web editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
+The editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
 * [p5.js-web-editor#375](https://github.com/processing/p5.js-web-editor/issues/375) - upload files by dragging them anywhere in the editor
 * [p5.js-web-editor#673](https://github.com/processing/p5.js-web-editor/issues/673) - upload a folder of assets
 * [p5.js-web-editor#387](https://github.com/processing/p5.js-web-editor/issues/387) - upload files by entering a url
 * bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403), [p5.js-web-editor#496](https://github.com/processing/p5.js-web-editor/issues/496), [p5.js-web-editor#645](https://github.com/processing/p5.js-web-editor/issues/645)
 * **Expected Outcomes**: Improved asset uploading workflow
 * **Skills Required**: JavaScript, HTML, React, CSS, Github
-* **Possible Mentors**: Rachel Lim, Austin Slominski
+* **Possible Mentors**: TBD
 * **Difficulty**: Intermediate
 
 ### Mobile Experience Improvements
+We have a few issues related to improving the mobile experience of the p5.js editor. A complete list of them can be found under [the 'Mobile' tag](https://github.com/processing/p5.js-web-editor/labels/Mobile)in the repository. 
 * **Expected Outcomes**: Improved functionality of web editor on tablets and phones
-* **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
+* **Skills Required**: Javascript, HTML, React, Github
 * **Possible Mentors**: Shuju Lin, Linda Paiste, Dewansh Thakur
 * **Difficulty**: Intermediate
 
 
-### Internationalization and Localization 
-Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
-* **Expected Outcomes**: Integration of a React internationalization library, and addition of one translation
-* **Skills Required**: JavaScript, HTML, React, Github
-* **Possible Mentors**: Rachel Lim
-* **Difficulty**: Intermediate
-
 ### Accessibility
 * Reviewing current state of application for keyboard users
-* Reviewing functionality with p5.accessibility library
 * Color contrast review (there are some open issues)
-* **Possible Mentors**: TBD
+* Addressing select open accessibility-related issues, which can be found within [the 'Accessibility' tag](https://github.com/processing/p5.js-web-editor/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aaccessibility) within the repository. 
+* **Possible Mentors**: Rachel Lim
 * **Difficulty**: Intermediate
 
 
@@ -216,8 +217,24 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
 * **Expected Outcomes**: Testing files added to web editor repository
 * **Skills Required**: JavaScript, HTML, CSS, Github
-* **Possible Mentors**: Rachel Lim, Linda Paiste
+* **Possible Mentors**: Linda Paiste
 * **Difficulty**: Intermediate
+
+### UI Updates to the About Modal
+Currently, the About Modal 
+* **Expected Outcomes**: Implementing the updated designs for the 'About' Modal. 
+* **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
+* **Possible Mentors**: TBD
+* **Difficulty**: Intermediate, Advanced
+
+
+### Adding User Permissions to Sketches
+Details are TBD. 
+* **Expected Outcomes**: User Permissions Added to Sketches. 
+* **Skills Required**: JavaScript, HTML, React, Github
+* **Possible Mentors**: TBD
+* **Difficulty**: Advanced
+
 
 
 
