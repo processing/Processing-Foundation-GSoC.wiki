@@ -4,7 +4,7 @@ Our mission at the Processing Foundation is to promote software learning within 
 
 For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. We aim to make our work accessible to everyone, especially those new to coding. Instead of adding complex features for experts, we focus on making everyday tasks easier for as many people as possible. Keep these values in mind when writing your proposal and you'll greatly increase your chances to get selected by the Processing Foundation for the GSoC program.
 
-For more information about the Google Summer of Code program please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
+For more information about the Google Summer of Code program and instructions on how to apply, please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
 
 To learn more about the Processing Foundation, see our official website at [processingfoundation.org](https://processingfoundation.org/).
 
