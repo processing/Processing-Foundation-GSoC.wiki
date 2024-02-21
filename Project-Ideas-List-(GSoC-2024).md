@@ -2,7 +2,7 @@
 
 We want to let you all know that the Processing Foundation will not be participating in Google Summer of Code (GSoC) 2024. However, we strongly encourage you to consider [other GSoC 2024 opportunities](https://summerofcode.withgoogle.com/programs/2024/organizations/). Participating in GSoC can be a valuable way to gain experience, contribute to meaningful projects, and connect with the wider open-source community.
 
-While the Processing Foundation will not be a part of GSoC this year, the project ideas list remains a valuable resource for those looking to contribute to our software projects. We invite you to review this page for ways to engage with our work. Please don't hesitate to connect with us through our GitHub repositories.
+While the Processing Foundation will not be a part of GSoC this year, our project ideas list remains a valuable resource for those looking to contribute to our software projects. We invite you to review this page for ways to engage with our work. Please don't hesitate to connect with us through our GitHub repositories.
 
 Thank you for your support and dedication to the Processing Foundation and its mission.
 
