@@ -1,3 +1,13 @@
+# Important Update on GSoC 2024
+
+We want to let you all know that the Processing Foundation will not be participating in Google Summer of Code (GSoC) 2024. However, we strongly encourage you to consider other GSoC 2024 opportunities. Participating in GSoC can be a valuable way to gain experience, contribute to meaningful projects, and connect with the wider open-source community.
+
+While the Processing Foundation will not be a part of GSoC this year, the project ideas list remains a valuable resource for those looking to contribute to our software projects. We invite you to review this page for ways to engage with our work. Please don't hesitate to connect with us through our GitHub repositories.
+
+Thank you for your support and dedication to the Processing Foundation and its mission.
+
+— The Processing Foundation Team
+
 # About the Processing Foundation
 
 Our mission at the Processing Foundation is to promote software learning within the arts, artistic learning within technology-related fields, and to celebrate the diverse communities that make these fields vibrant, liberatory, and innovative. Our goal is to support people of all backgrounds in learning how to program and make creative work with code, especially those who might not otherwise have access to tools and resources. We also believe that some of the most radical futures and innovative technologies are being built by communities that have been pushed to the margins by dominant tech.
