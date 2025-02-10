@@ -25,11 +25,19 @@ This section contains a list of ideas and how you can help contribute to the Pro
 
 ## User-Friendly Features in the p5.js Editor
 
-The p5.js Editor has thousands of users, and 15% of them use the current autocomplete feature - [try it out](https://editor.p5js.org/) by turning it on in the settings! How can this feature be improved or expanded to make writing code in the p5.js Editor even friendlier? For example, the behavior of the current hinter can be improved, by providing help not only during typing, but also when hovering over parts of the code. For a longer/larger project, you can instead propose a custom context menu for the p5.js Editor: when a user right-clicks, what would be helpful for them to see and do? Alternatively, we welcome proposals that focus on improving the accessibility of the autocomplete hinter, such as for screenreader users.
+The p5.js Editor has thousands of users, and 15% of them use the current autocomplete feature - [try it out](https://editor.p5js.org/) by turning it on in the settings! **How can this feature be improved or expanded to make writing code in the p5.js Editor even friendlier?** For example, the behavior of the current hinter can be improved, by providing help not only during typing, but also when hovering over parts of the code. For a longer/larger project, you can instead propose a custom context menu for the p5.js Editor: when a user right-clicks, what would be helpful for them to see and do? Alternatively, we welcome proposals that focus on improving the accessibility of the autocomplete hinter, such as for screenreader users.
 
 * _Expected outcomes:_ A possible **technical outcome** could be a pull request or a release in the p5.js-web-editor project that updates the autocomplete widget, or adds a custom context menu widget. The **community impact** will be among those who use the p5.js Editor, which gets around 200,000 views weekly!
 * _Skills:_ Some experience with JavaScript required. Familiarity with digital accessibility (a11y); TypeScript; and/or documentation.js/JSDoc can be a plus.
 * _Possible mentor:_ [Diya Solanki](https://github.com/diyaayay)
 * _Size and Rating:_ 90H-175H, Medium
 
+## Accessibility Improvements in the p5.js Editor
+
+Adding [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can then explore ways to make accessibility testing more approachable for future contributors by creating a **proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization**. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition. Weekly, there are 200,000 views of the p5.js Editor from different browsers, from tablets and mobile devices, using screen readers, and from different world regions.
+
+* _Expected outcomes: _A possible technical outcome could be one or more pull requests in the p5.js-web-editor repository that implements editor accessibility improvements. The community impact will be among those who use the p5.js Editor, as well as the potential to broaden accessibility of p5.js tools to more users!
+* _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills! Familiarity with digital accessibility (a11y) or GitHub Actions/Workflows can be a plus.
+* _Possible Mentor:_ Tristan Espinoza 
+* _Size and Rating:_ 90H, Easy/Medium
 
