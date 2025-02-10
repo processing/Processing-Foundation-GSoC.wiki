@@ -50,3 +50,11 @@ This project aims to **implement a visual snapshot testing system for [Processin
 * Skills required/preferred: Java, JavaScript, GitHub Actions/Workflows
 * _Size and Rating:_ 175H, Medium
 
+## Friendly Reference Translation Tasks
+
+The p5.js website provides the most up-to-date reference for p5.js and p5.sound.js in five languages. The reference is automatically generated from inline documentation in the code, and translations are provided by contributors.** How can more friendly developer tools - such as GitHub automations - could help contributors work on translating documentation?** The p5.js reference strives to be user-friendly, welcoming, and accurate, so it is important that translation itself is not automated. Making it easier to contribute a translation helps invite more users of p5.js around the world to get involved in contributing to p5.js!
+
+* _Expected Outcomes:_ The **technical outcome** would be one or more GitHub Actions in [the p5.js reference website repository](https://github.com/processing/p5.js-website). This project idea focuses on improving developer tooling, so the **community impact** extends to p5.js contributors and users worldwide!
+* _Skills/tech:_ JavaScript, Astro, Github Actions/Workflows; optional: JSDoc, documentation.js
+* _Possible mentor:_ [Stalgia Grigg](https://stalgiagrigg.name/)
+* _Size and Rating:_ 175H, Medium/Hard
