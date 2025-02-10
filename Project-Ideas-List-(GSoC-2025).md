@@ -12,18 +12,24 @@ For more information about GSoC and instructions on how to apply, please see our
 
 # Project ideas
 
-This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), and [p5.js Editor](https://editor.p5js.org/)
+This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), and [p5.js Editor](https://editor.p5js.org/). Each project has both a potential technical outcome, and a significant possible community impact - we are excited to hear your creative approaches to any of these timely technical challenges!
 
 ## Friendly Sketch Embedder for p5.js
 
 **Create a user-friendly tool that guides a p5.js user of any level to help showcase their work in their own websites.** Anyone can make a sketch with p5.js - as interactive art, as teaching material, as data visualization, as game, as diary, and as anything else they can imagine! A p5.js sketch is a canvas element that can be included in any website, and existing tutorials help to do this. How can embedding a sketch be streamlined, and support all the different kinds of use-cases and customizations? For example, a teacher may want to include code snippets; an artist may want to arrange multiple sketches next to one another. 
 
-Expected outcomes: A possible **technical outcome** could be a standalone interactive webpage with user-friendly settings that helps visitors to generate sketch embed code depending on their needs. The **community impact** can be very wide, making it easier for users to take their work beyond a classroom or a tutorial and into their own interactive online space.
+* _Expected outcomes:_ A possible **technical outcome** could be a standalone interactive webpage with user-friendly settings that helps visitors to generate sketch embed code depending on their needs. The **community impact** can be very wide, making it easier for users to take their work beyond a classroom or a tutorial and into their own interactive online space.
+* _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
+* _Possible mentor:_ [Dora Do](https://doradocodes.com/)
+* _Size and Rating:_ 90H, Easy/Medium
 
-Skills: Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
+## User-Friendly Features in the p5.js Editor
 
-Possible mentor: Dora Do
+The p5.js Editor has thousands of users, and 15% of them use the current autocomplete feature - [try it out](https://editor.p5js.org/) by turning it on in the settings! How can this feature be improved or expanded to make writing code in the p5.js Editor even friendlier? For example, the behavior of the current hinter can be improved, by providing help not only during typing, but also when hovering over parts of the code. For a longer/larger project, you can instead propose a custom context menu for the p5.js Editor: when a user right-clicks, what would be helpful for them to see and do? Alternatively, we welcome proposals that focus on improving the accessibility of the autocomplete hinter, such as for screenreader users.
 
-Size: 90H
+* _Expected outcomes:_ A possible **technical outcome** could be a pull request or a release in the p5.js-web-editor project that updates the autocomplete widget, or adds a custom context menu widget. The **community impact** will be among those who use the p5.js Editor, which gets around 200,000 views weekly!
+* _Skills:_ Some experience with JavaScript required. Familiarity with digital accessibility (a11y); TypeScript; and/or documentation.js/JSDoc can be a plus.
+* _Possible mentor:_ [Diya Solanki](https://github.com/diyaayay)
+* _Size and Rating:_ 90H-175H, Medium
 
-Rating: Easy/medium
+
