@@ -16,7 +16,7 @@ This section contains a list of ideas and how you can help contribute to the Pro
 
 ## Friendly Sketch Embedder for p5.js
 
-**Create a user-friendly tool that guides a [https://github.com/processing/p5.js](p5.js) user of any level to help showcase their work in their own websites.** Anyone can make a sketch with p5.js - as interactive art, as teaching material, as data visualization, as game, as diary, and as anything else they can imagine! A p5.js sketch is a canvas element that can be included in any website, and existing tutorials help to do this. How can embedding a sketch be streamlined, and support all the different kinds of use-cases and customizations? For example, a teacher may want to include code snippets; an artist may want to arrange multiple sketches next to one another. 
+**Create a user-friendly tool that guides a [p5.js](https://github.com/processing/p5.js) user of any level to help showcase their work in their own websites.** Anyone can make a sketch with p5.js - as interactive art, as teaching material, as data visualization, as game, as diary, and as anything else they can imagine! A p5.js sketch is a canvas element that can be included in any website, and existing tutorials help to do this. How can embedding a sketch be streamlined, and support all the different kinds of use-cases and customizations? For example, a teacher may want to include code snippets; an artist may want to arrange multiple sketches next to one another. 
 
 * _Expected outcomes:_ A possible **technical outcome** could be a standalone interactive webpage with user-friendly settings that helps visitors to generate sketch embed code depending on their needs. The **community impact** can be very wide, making it easier for users to take their work beyond a classroom or a tutorial and into their own interactive online space.
 * _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
@@ -25,7 +25,7 @@ This section contains a list of ideas and how you can help contribute to the Pro
 
 ## User-Friendly Features in the p5.js Editor
 
-The [p5.js Editor](https://github.com/processing/p5.js-web-editor) has thousands of users, and 15% of them use the current autocomplete feature - [try it out](https://editor.p5js.org/) by turning it on in the settings! **How can this feature be improved or expanded to make writing code in the p5.js Editor even friendlier?** For example, the behavior of the current hinter can be improved, by providing help not only during typing, but also when hovering over parts of the code. For a longer/larger project, you can instead propose a custom context menu for the p5.js Editor: when a user right-clicks, what would be helpful for them to see and do? Alternatively, we welcome proposals that focus on improving the accessibility of the autocomplete hinter, such as for screenreader users.
+The [p5.js Editor](https://github.com/processing/p5.js-web-editor) has thousands of users, and 15% of them use the current autocomplete feature - [try it out](https://editor.p5js.org/) by turning it on in the settings! **How can this feature be improved or expanded to make writing code in the p5.js Editor even friendlier?** For a longer/larger project, you can propose a custom context menu for the p5.js Editor: when a user right-clicks, what would be helpful for them to able to see and do? Alternatively, we welcome proposals that focus on improving the accessibility of the autocomplete hinter, such as for screenreader users.
 
 * _Expected outcomes:_ A possible **technical outcome** could be a pull request or a release in the p5.js-web-editor project that updates the autocomplete widget, or adds a custom context menu widget. The **community impact** will be among those who use the p5.js Editor, which gets around 200,000 views weekly!
 * _Skills:_ Some experience with JavaScript required. Familiarity with digital accessibility (a11y); TypeScript; and/or documentation.js/JSDoc can be a plus.
@@ -34,7 +34,7 @@ The [p5.js Editor](https://github.com/processing/p5.js-web-editor) has thousands
 
 ## Approachable Accessibility for p5.js Editor Contributors
 
-Accessibility is very important for the [p5.js Editor](https://github.com/processing/p5.js-web-editor), but contributors sometimes face challenges testing and implementing accessibility feature. This project starts with [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can then explore ways to **make accessibility testing more approachable for future contributors** by creating a proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition. The 200k weekly views of the p5.js Editor include different browsers, tablets and mobile devices, and come from different world regions!
+Accessibility is very important for the [p5.js Editor](https://github.com/processing/p5.js-web-editor), but contributors sometimes face challenges testing and implementing accessibility feature. This project starts with [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can explore ways to **make accessibility testing more approachable for future contributors** by creating a proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition.
 
 * _Expected outcomes:_ A possible **technical outcome** could be one or more pull requests in the p5.js-web-editor repository that implements editor accessibility improvements. This project idea focuses on improving developer tooling, so the **community impact** extends to both users of the p5.js Editor, and to its contributors.
 * _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
@@ -47,8 +47,17 @@ This project aims to **implement a visual snapshot testing system for [Processin
 
 * _Expected Outcomes:_ The **technical outcome** would be an automated snapshot testing system for Processing with pixel comparisons, GitHub integration, baseline snapshots, and documentation. This project idea focuses on improving developer tooling, so the **community impact** extends to both users of Processing, and to its current and future contributors!
 * _Possible Mentors:_ [Claudine Chen](https://mingness.github.io/)
-* Skills required/preferred: Java, JavaScript, GitHub Actions/Workflows
+* _Skills required/preferred:_ Java, JavaScript, GitHub Actions/Workflows
 * _Size and Rating:_ 175H, Medium
+
+## Code Translation for Processing Sound and p5.sound.js
+
+Both p5.js and Processing support sound synthesis, playback, and analysis, but only p5.js does it directly in the web browser with [p5.sound.js](https://github.com/processing/p5.sound.js). An automated tool converting [Processing Sound](https://processing.org/reference/libraries/sound/index.html) to p5.sound.js and vice versa would benefit both communities: Processing Sound users could more easily share work on the web, and p5.sound.js users could more easily adapt their sketches to a wide variety of devices. A code translation tool could also serve as a proof of concept for broader Processing–p5.js translation, which would improve sharing and collaboration across platforms beyond sound.
+
+* _Expected Outcomes:_ A possible **technical outcome** could be a standalone interactive webpage with user-friendly settings that helps convert Processing Sound sketches into p5.sound.js sketches, and vice versa. This project idea focuses on improving developer tooling, so the **community impact** extends to both users of Processing Sound and p5.sound.js, and to current and future contributors!
+* _Possible Mentors:_ Kevin Stadler
+* _Skills:_ experience with both Java and JavaScript essential; optionally: some familiarity with p5.sound.js, Processing Sound, or Web Audio technologies can be a plus
+* _Size and Rating:_ 175H, Medium/Hard
 
 ## Friendly p5.js Reference Translation Tasks
 
