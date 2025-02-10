@@ -32,12 +32,12 @@ The p5.js Editor has thousands of users, and 15% of them use the current autocom
 * _Possible mentor:_ [Diya Solanki](https://github.com/diyaayay)
 * _Size and Rating:_ 90H-175H, Medium
 
-## Accessibility Improvements in the p5.js Editor
+## Smoother Contribution Accessibility in the p5.js Editor
 
-Adding [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can then explore ways to make accessibility testing more approachable for future contributors by creating a **proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization**. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition. Weekly, there are 200,000 views of the p5.js Editor from different browsers, from tablets and mobile devices, using screen readers, and from different world regions.
+Accessibility is important in the p5.js Editor, but contributors sometimes face challenges testing and implementing accessibility feature. This project starts with [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can then explore ways to **make accessibility testing more approachable for future contributors** by creating a **proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization**. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition. Weekly, there are 200,000 views of the p5.js Editor from different browsers, from tablets and mobile devices, using screen readers, and from different world regions.
 
-* _Expected outcomes: _A possible technical outcome could be one or more pull requests in the p5.js-web-editor repository that implements editor accessibility improvements. The community impact will be among those who use the p5.js Editor, as well as the potential to broaden accessibility of p5.js tools to more users!
-* _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills! Familiarity with digital accessibility (a11y) or GitHub Actions/Workflows can be a plus.
+* _Expected outcomes:_ A possible technical outcome could be one or more pull requests in the p5.js-web-editor repository that implements editor accessibility improvements. This project idea focuses on improving developer tooling, so the community impact extends to both users of the p5.js Editor, and to its contributors.
+* _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
 * _Possible Mentor:_ Tristan Espinoza 
 * _Size and Rating:_ 90H, Easy/Medium
 
