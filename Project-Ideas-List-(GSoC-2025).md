@@ -6,7 +6,7 @@ To learn more about the Processing Foundation, see our official website at [proc
 
 # What makes a good proposal?
 
-For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. We aim to make our work accessible to everyone, especially those new to coding. Therefore, we focus on making everyday tasks easier for as many people as possible more than on adding shiny new features for experts. Keep these values in mind when writing your proposal and you'll greatly increase your chances to get selected by the Processing Foundation for the GSoC program.
+For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. We aim to make our work accessible to everyone, especially those new to coding. Therefore, we focus on making everyday tasks easier for as many people as possible more than on adding features for experts. Keep these values in mind when writing your proposal and you'll greatly increase your chances to get selected by the Processing Foundation for the GSoC program.
 
 For more information about GSoC and instructions on how to apply, please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
 
@@ -36,7 +36,7 @@ The [p5.js Editor](https://github.com/processing/p5.js-web-editor) has thousands
 
 Accessibility is very important for the [p5.js Editor](https://github.com/processing/p5.js-web-editor), but contributors sometimes face challenges testing and implementing accessibility feature. This project starts with [ARIA-roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) to the File Manager, Project List View, or User Account Settings. Based on the challenges encountered by the contributor, they can explore ways to **make accessibility testing more approachable for future contributors** by creating a proof-of-concept tool in the following areas: seamless integration of manual testing, increasing understanding of UX for screen reader users, or strategies for ARIA internationalization. We have found that automated accessibility testing tools alone are not thorough enough, but accessibility testing (both manual and automated) is needed for every feature addition.
 
-* _Expected outcomes:_ A possible **technical outcome** could be one or more pull requests in the p5.js-web-editor repository that implements editor accessibility improvements. This project idea focuses on improving developer tooling, so the **community impact** extends to both users of the p5.js Editor, and to its contributors.
+* _Expected outcomes:_ A possible **technical outcome** could be pull request(s) in the p5.js-web-editor repository that implements editor accessibility improvements. This project idea focuses on improving developer tooling, so the **community impact** extends to both users of the p5.js Editor, and to its contributors.
 * _Skills:_ Some familiarity of JavaScript is needed, but this could be a good project to sharpen your skills!
 * _Possible Mentor:_ Tristan Espinoza 
 * _Size and Rating:_ 90H, Easy/Medium
@@ -61,9 +61,9 @@ Both p5.js and Processing support sound synthesis, playback, and analysis, but o
 
 ## Friendly p5.js Reference Translation Tasks
 
-The p5.js website provides the most up-to-date [reference](https://p5js.org/reference/) for p5.js and p5.sound.js in five languages. The reference is automatically generated from inline documentation in the code, and translations are provided by contributors. **How can more friendly developer tools - such as GitHub automations - could help contributors work on translating documentation?** The p5.js reference strives to be user-friendly, welcoming, and accurate, so it is important that translation itself is not automated. Making it easier to contribute a translation helps invite more users of p5.js around the world to get involved in contributing to p5.js!
+The p5.js website provides the most up-to-date [reference](https://p5js.org/reference/) for p5.js and p5.sound.js in five languages. The reference is automatically generated from inline documentation in the code, and translations are provided by contributors. **How can friendlier developer tools - such as GitHub automations - could help contributors work on translating documentation?** The p5.js reference strives to be user-friendly, welcoming, and accurate, so it is important that translation itself is not automated. Making it easier to contribute a translation helps invite more users of p5.js around the world to get involved in contributing to p5.js!
 
-* _Expected Outcomes:_ The **technical outcome** would be one or more GitHub Actions in [the p5.js reference website repository](https://github.com/processing/p5.js-website). This project idea focuses on improving developer tooling, so the **community impact** extends to p5.js contributors and users worldwide!
+* _Expected Outcomes:_ The **technical outcome** would be GitHub Action(s) in [the p5.js reference website repository](https://github.com/processing/p5.js-website). This project idea focuses on improving developer tooling, so the **community impact** extends to p5.js contributors and users worldwide!
 * _Skills/tech:_ JavaScript, Astro, Github Actions/Workflows; optional: JSDoc, documentation.js
 * _Possible mentor:_ [Stalgia Grigg](https://stalgiagrigg.name/)
 * _Size and Rating:_ 175H, Medium/Hard
