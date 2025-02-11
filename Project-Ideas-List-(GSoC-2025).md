@@ -50,7 +50,7 @@ This project aims to **implement a visual snapshot testing system for [Processin
 * _Skills required/preferred:_ Java, JavaScript, GitHub Actions/Workflows
 * _Size and Rating:_ 175H, Medium
 
-## Code Translation for Processing Sound and p5.sound.js
+## Code Translation from Processing Sound to p5.sound.js and back
 
 Both p5.js and Processing support sound synthesis, playback, and analysis, but only p5.js does it directly in the web browser with [p5.sound.js](https://github.com/processing/p5.sound.js). An automated tool converting [Processing Sound](https://processing.org/reference/libraries/sound/index.html) to p5.sound.js and vice versa would benefit both communities: Processing Sound users could more easily share work on the web, and p5.sound.js users could more easily adapt their sketches to a wide variety of devices. A code translation tool could also serve as a proof of concept for broader Processing–p5.js translation, which would improve sharing and collaboration across platforms beyond sound.
 
