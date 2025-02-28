@@ -10,6 +10,8 @@ For all of our projects, it's incredibly important that things are kept as simpl
 
 For more information about GSoC and instructions on how to apply, please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
 
+You can also check out the [p5.js Contributor Resources](https://p5js.org/contribute/) or [ask questions on the GSoC 2025 Discourse thread](https://discourse.processing.org/t/suggestions-for-new-contributors-gsoc-2025/45641)
+
 # Project ideas
 
 This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), and [p5.js Editor](https://editor.p5js.org/). Each project has both a potential technical outcome, and a significant possible community impact - we are excited to hear your creative approaches to any of these timely technical challenges!
