@@ -16,6 +16,12 @@ For more information about GSoC and instructions on how to apply, please see our
 
 This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), and [p5.js Editor](https://editor.p5js.org/). Each project has both a potential technical outcome, and a significant possible community impact - we are excited to hear your creative approaches to any of these timely technical challenges!
 
+* [Good First Issues in p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Good%20First%20Issue%22)
+* [Good First Issues in p5.js Editor](https://github.com/processing/p5.js-web-editor/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Good%20First%20Issue%22)
+* [Help Wanted Issues in Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22help%20wanted%22)
+* [p5.sound.js Issues](https://github.com/processing/p5.sound.js/issues)
+
+
 ## Friendly Sketch Embedder for p5.js
 
 **Create a user-friendly tool that guides a [p5.js](https://github.com/processing/p5.js) user of any level to help showcase their work in their own websites.** Anyone can make a sketch with p5.js - as interactive art, as teaching material, as data visualization, as game, as diary, and as anything else they can imagine! A p5.js sketch is a canvas element that can be included in any website, and existing tutorials help to do this. How can embedding a sketch be streamlined, and support all the different kinds of use-cases and customizations? For example, a teacher may want to include code snippets; an artist may want to arrange multiple sketches next to one another. 
