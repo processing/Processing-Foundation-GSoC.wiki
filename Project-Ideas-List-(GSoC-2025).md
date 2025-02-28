@@ -10,7 +10,7 @@ For all of our projects, it's incredibly important that things are kept as simpl
 
 For more information about GSoC and instructions on how to apply, please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
 
-You can also check out the [p5.js Contributor Resources](https://p5js.org/contribute/) or [ask questions on the GSoC 2025 Discourse thread](https://discourse.processing.org/t/suggestions-for-new-contributors-gsoc-2025/45641)!
+🌸🌸🌸 You can also check out the [p5.js Contributor Resources](https://p5js.org/contribute/) or [ask questions on the GSoC 2025 Discourse thread](https://discourse.processing.org/t/suggestions-for-new-contributors-gsoc-2025/45641)! 🌸🌸🌸 
 
 # Project ideas
 
