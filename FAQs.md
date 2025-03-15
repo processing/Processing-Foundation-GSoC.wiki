@@ -18,7 +18,7 @@ Proposals are welcome to integrate _a little bit_ of prototyping or user researc
 
 No matter how much experience with programming you might have, estimating how long a technical task really takes can be really hard! So the more your timeline can reflect your own self-knowledge, the better. If you don’t know how long a task will take, is it possible to break it down into smaller pieces that can be more easily understood? Can buffer be built in to help make your timeline more possible?
 
-You can start putting your proposal together, and I’d suggest (this might be helpful for everyone:) to first envision what you’d want the final result to potentially look like (maybe imagine 2-3 different ideas of a final outcome you’d be happy with, and pick one!) and then work backwards to create a timeline.
+You can start putting your proposal together, and we'd suggest to first envision what you’d want the final result to potentially look like (maybe imagine 2-3 different ideas of a final outcome you’d be happy with, and pick one!) and then work backwards to create a timeline.
 
 # How to get feedback?
 
