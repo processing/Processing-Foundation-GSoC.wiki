@@ -26,7 +26,7 @@ You can start putting your proposal together, and I’d suggest (this might be h
 * **March 24 - April 8:** Register on the site and submit proposals for projects. After this, proposals will be reviewed by mentors. 
 * **May 8:** Selected projects and participants are announced, and mentorship begins!
 
-The time to submit proposals will be March 24 - April 8. Just before then, I’ll post [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) **and here** instructions on how to send in your draft to us individual feedback with the relevant mentors. That way, **if you have a proposal ready at that time**, you can get a one round of feedback from the mentors before submitting in to GSoC directly.
+The time to submit proposals will be March 24 - April 8. Just before then, I’ll post [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) **and here** instructions on how to send in your draft to us for individual feedback with the relevant mentors. That way, **if you have a proposal ready at that time**, you can get a round of feedback from the mentors before submitting in to GSoC directly.
 
 You’re welcome to ask questions (also quite detailed ones, as you see above) here until March 24th, and I’ll do my best to answer them. I am sure many questions also apply to others, so that’s why i’m taking this grouped Q&A approach to answering them. Then, if you have a draft ready by March 24th, you can have an opportunity to get feedback before final submission.
 
