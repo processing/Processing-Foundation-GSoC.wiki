@@ -110,6 +110,10 @@ So as you’re putting together a proposal, you can make a list of everything yo
 
 For this one in particular, I suggest checking out the most recent Processing4 release. It does have Java tests. If you’re not already familiar with how p5.js snapshot tests work, that would also be really helpful here (you can read about them in the [last section of the p5.js unit testing doc](https://p5js.org/contribute/unit_testing/)).
 
+Picking one test and trying to port it might be good research on how challenging the porting itself may be. To figure out the priority areas for what parts of the functionality tests should cover, you can also research old GitHub issues! Closed or open bug reports, for example.
+
+Ultimately, the **purpose of tests** is to make it more comfortable for contributors to add new features or make performance improvements without accidentally breaking anything unexpected. So if your proposal suggests which areas are most important to cover, and explains why you think that (from reading old issues or any other approach!), that would be an excellent evidence-based prioritization of the project.
+
 In terms of preparing and getting familiar with all the repositories - for all projects but especially for the more developer-tools ones like this, it is likely to be much more informative for you to go through the open discussions; and older closed issues or PRs related to specific updates (when was a particular test added? What can you learn from that?). Most likely, there aren’t many “good first issue” opportunities for these more complex projects, so it’s not a problem at all if during the proposal phase you focus on understanding the challenges that exist.
 
 ## [Code Translation between Processing Sound and p5.sound.js](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#code-translation-between-processing-sound-and-p5soundjs)
