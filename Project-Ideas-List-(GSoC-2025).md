@@ -12,6 +12,8 @@ For more information about GSoC and instructions on how to apply, please see our
 
 🌸 Have questions about the organization or the projects? Check out the [GSoC 2025 Discourse thread](https://discourse.processing.org/t/suggestions-for-new-contributors-gsoc-2025/45641)! 🌸
 
+🌼 We're keeping the [**Frequently Asked Questions (FAQs)**](https://github.com/processing/Processing-Foundation-GSoC/wiki/FAQs) resource up-to-date with questions people have been asking, so if the thread is a bit too much to read through, start with the FAQs! 🌼 
+
 # Project ideas
 
 This section contains a list of ideas and how you can help contribute to the Processing Foundation's work on [Processing](https://processing.org), [p5.js](http://p5js.org), and [p5.js Editor](https://editor.p5js.org/). Each project has both a potential technical outcome, and a significant possible community impact - we are excited to hear your creative approaches to any of these timely technical challenges!
