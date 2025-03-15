@@ -10,7 +10,7 @@ We suggest getting familiar with the part of the code and ecosystem more relevan
 
 First, please be sure to review [the official GSoC guidance on writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal), as well as all the resources we've put together in this wiki.
 
-Second, if you’re not sure were to start, we do generally recommend checking out [this possible structure](https://cyber.harvard.edu/gsoc/Application_Template) but we will **not be evaluating you on a specific structure**. We would rather get to know you and your ideas and interests through the proposal: if you think in bullet points or diagrams, keep those! No need to turn them into paragraphs or structures that don’t feel helpful.
+Second, if you’re not sure were to start, we do generally recommend checking out [this possible structure](https://cyber.harvard.edu/gsoc/Application_Template) but we will not be evaluating you on a specific structure. We would rather get to know you and your ideas and interests through the proposal: if you think in bullet points or diagrams, keep those! No need to turn them into paragraphs or structures that don’t feel helpful.  The page I shared above just gives some ideas of content you can include; you can include any of that information that you think is helpful. **There is NO set template.** Please use the format and style that best suits you to describe a project proposal. A proposal should be **around 3-6 pages**, but it might be longer or shorter depending on the content.
 
 Third, one of the most important parts of the proposal is creating both a technical outline of work and a timeline. One helpful rule of thumb here might be that **less is more**. Regardless of project size, please feel free to build in buffer for uncertainty or experimentation. A more kind and thoughtful timeline is better than a one with too many tasks to be realistic. Planning to do 1 thing well, with time for exploration and testing is more compelling than planning to try out 5 things without enough time to really go deep on any one of them.
 
@@ -18,11 +18,17 @@ Proposals are welcome to integrate _a little bit_ of prototyping or user researc
 
 No matter how much experience with programming you might have, estimating how long a technical task really takes can be really hard! So the more your timeline can reflect your own self-knowledge, the better. If you don’t know how long a task will take, is it possible to break it down into smaller pieces that can be more easily understood? Can buffer be built in to help make your timeline more possible?
 
+You can start putting your proposal together, and I’d suggest (this might be helpful for everyone:) to first envision what you’d want the final result to potentially look like (maybe imagine 2-3 different ideas of a final outcome you’d be happy with, and pick one!) and then work backwards to create a timeline.
+
 # How to get feedback?
 
 * **Feb 26 - March 24:** You’re welcome to ask questions on [the Discourse thread](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) 
 * **March 24 - April 8:** Register on the site and submit proposals for projects. After this, proposals will be reviewed by mentors. 
 * **May 8:** Selected projects and participants are announced, and mentorship begins!
+
+The time to submit proposals will be March 24 - April 8. Just before then, I’ll post [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) **and here** instructions on how to send in your draft to us individual feedback with the relevant mentors. That way, if you have a proposal ready in the next couple of weeks, you can definitely get a one round of feedback from the mentors before submitting in to GSoC directly.
+
+You’re welcome to ask questions (also quite detailed ones, as you see above) here until March 24th, and I’ll do my best to answer them. I am sure many questions also apply to others, so that’s why i’m taking this grouped Q&A approach to answering them. Then, if you have a draft ready by March 24th, you can have an opportunity to get feedback before final submission.
 
 # How are proposals evaluated?
 
@@ -67,6 +73,8 @@ In the case of the friendly sketch embedder project, using the p5.js Editor to m
 
 When we were discussing this project, we envisioned some balance of using some of the many tools/methods out there, and building something stand-alone so that it could be really user-friendly and straightforward.
 
+Because this particular project is pretty stand-alone, you can propose any framework that supports your vision. It’s important the p5.js sketches can be robustly embedded in that website, so that’s something to consider when making your proposal. You can check out how embedding sketches with editable code currently works in the p5.js-website repository, as an example, if you’re curious; but this is very flexible.
+
 ## [User-Friendly Features in the p5.js Editor](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#user-friendly-features-in-the-p5js-editor)
 
 This is a project idea is one we expect to be around Medium difficulty, and also has (like all the projects on the list!) great community impact potential. If you’re more excited in crafting an end-user-facing feature, this may be the right project for you to consider.
@@ -100,6 +108,10 @@ So as you’re putting together a proposal, you can make a list of everything yo
 
 ## [Bring Visual Tests to Processing](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#bring-visual-tests-to-processing)
 
+For this one in particular, I suggest checking out the most recent Processing4 release. It does have Java tests. If you’re not already familiar with how p5.js snapshot tests work, that would also be really helpful here (you can read about them in the [last section of the p5.js unit testing doc](https://p5js.org/contribute/unit_testing/)).
+
+In terms of preparing and getting familiar with all the repositories - for all projects but especially for the more developer-tools ones like this, it is likely to be much more informative for you to go through the open discussions; and older closed issues or PRs related to specific updates (when was a particular test added? What can you learn from that?). Most likely, there aren’t many “good first issue” opportunities for these more complex projects, so it’s not a problem at all if during the proposal phase you focus on understanding the challenges that exist.
+
 ## [Code Translation between Processing Sound and p5.sound.js](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#code-translation-between-processing-sound-and-p5soundjs)
 
 This could be a really impactful project (as they all would be!) and (as with all of them:) we are open to your ideas. You can check out [existing tutorials](https://processing.org/tutorials/sound/#music-and-sound-programming-in-the-arts) where Processing sound is used but can’t be demonstrated in the browser. How can you approach translating that Processing code into p5.sound.js code? If you haven’t played with p5.sound.js and Processing sound yet, that would be a great starting point too, to understand where they overlap and where they don’t:
@@ -112,3 +124,7 @@ This project in particular requires thinking creatively about how to translate c
 ## [Friendly p5.js Reference Translation Tasks](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#friendly-p5js-reference-translation-tasks)
 
 You can check out [open “Translation” issues](https://github.com/processing/p5.js-website/issues?q=is%3Aissue%20state%3Aopen%20label%3ATranslation) to get a sense of how translation has to be managed currently. This project idea is one that we expect to be medium/hard in difficulty, and that the technical solution is something we are very open to. The current system first generates part of the website (the reference) from the core library code (documentation.js); then the .mdx files in English are built from that; then each language translation is manually added. Thus, updates to content require manual checking of what needs to be updated and where. Meanwhile, translation is typically one of the best ways for newcomers to get involved in open-source, so making any aspect of this much smoother would be really impactful in the community, and could even make it possible to [expand language support](https://github.com/processing/p5.js-website/issues/640)! So if you’re interested in working with multiple repositories, an integrated workflow over multiple technologies (see the stack in the ideas list), and if you can feel yourself excitedly imagining multiple possible engineering solutions to try out, then this could be the right project for you to consider.
+
+Right now there are no automations around translation. If you check out [this current issue about translating the Code of Conduct](https://github.com/processing/p5.js-website/issues/708), you can get a sense for the current process, and maybe get some ideas of what might be helpful. Additionally to creating new translations is maintaining translations; such as the reference.
+
+Proposals about translations should try to answer the question: **How can friendlier developer tools - such as GitHub automations - could help contributors work on translating documentation?**
