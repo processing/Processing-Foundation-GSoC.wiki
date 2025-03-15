@@ -10,6 +10,14 @@ We suggest getting familiar with the part of the code and ecosystem more relevan
 
 First, please be sure to review [the official GSoC guidance on writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal), as well as all the resources we've put together in this wiki.
 
+Second, if you’re not sure were to start, we do generally recommend checking out [this possible structure](https://cyber.harvard.edu/gsoc/Application_Template) but we will **not be evaluating you on a specific structure**. We would rather get to know you and your ideas and interests through the proposal: if you think in bullet points or diagrams, keep those! No need to turn them into paragraphs or structures that don’t feel helpful.
+
+Third, one of the most important parts of the proposal is creating both a technical outline of work and a timeline. One helpful rule of thumb here might be that **less is more**. Regardless of project size, please feel free to build in buffer for uncertainty or experimentation. A more kind and thoughtful timeline is better than a one with too many tasks to be realistic. Planning to do 1 thing well, with time for exploration and testing is more compelling than planning to try out 5 things without enough time to really go deep on any one of them.
+
+Proposals are welcome to integrate _a little bit_ of prototyping or user research into the timeline, as long as it doesn’t make the project very difficult to finish on time
+
+No matter how much experience with programming you might have, estimating how long a technical task really takes can be really hard! So the more your timeline can reflect your own self-knowledge, the better. If you don’t know how long a task will take, is it possible to break it down into smaller pieces that can be more easily understood? Can buffer be built in to help make your timeline more possible?
+
 # How to get feedback?
 
 * **Feb 26 - March 24:** You’re welcome to ask questions on [the Discourse thread](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) 
@@ -36,13 +44,24 @@ Please be sure to check out the [Contributor Guidelines](https://p5js.org/contri
 
 This is really important, and I know if can be frustrating to wait for responses, but that is why it may be helpful to keep in mind that, under the all-contributors specification, [there are many ways to contribute outside of GitHub](https://allcontributors.org/docs/en/emoji-key), too!
 
+# What if there are technical roadblocks, like installing something?
+
+Installation can sometimes be challenging because each piece of software can require multiple other pieces of software with specific versions. Usually, if an installation guide specifies a version of anything, it is very important to follow that exactly. So if you are having problems, please try to follow the steps as precisely as possible; if you are still having problems anyway, then it could be a bug! When you file a bug please make sure to include as much information as possible in your new issue / bug report: which step did you get to in the installation guide successfully? What error output do you see?
+
+Having installation problems is really common, so I hope the above can be helpful more generally too: when in doubt, try to clean up your (digital) workspace, start from step 1 of the installation guide, and document what’s going on so it’s possible to ask for help!
+
 # Tips for the 2025 projects
 
 All these comments are based on questions that came up in the Discourse thread. Keep in mind some of the tips might be applicable even beyond the specific project!
 
 ## [Friendly Sketch Embedder for p5.js](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#friendly-sketch-embedder-for-p5js)
 
-If you want to work on this project, one way to go about it is to investigate what existing methods and tools exist (many of them out there!) and then figure out which (and how!) can be meaningfully combined into an embedder tool. This investigation can look like trying out existing tools, maybe even creating open-source examples/tutorials about them (this would certainly count as a contribution!), but not quite yet developing the project itself.
+If you want to work on this project, one way to go about it is to investigate what existing methods and tools exist (many of them out there!) and then figure out which (and how!) can be meaningfully combined into an embedder tool. This investigation can look like trying out existing tools, maybe even creating open-source examples/tutorials about them (this would certainly count as a contribution!), but not quite yet developing the project itself. I encourage anyone thinking about this project to check out existing methods of embedding sketches:
+
+1. Editable editor with previews, like in the [p5.js reference](https://p5js.org/reference/p5/alpha/) or [the tutorials](https://p5js.org/tutorials/get-started/) - keep in mind that sometimes people want to include code; sometimes not editable; sometimes not at all. Sometimes people might want multiple sketches on a page with different settings; if it’s a sketch that makes sound, for example, when should it autoplay or not?
+2. More details on [instance vs global mode](https://github.com/processing/p5.js/wiki/Global-and-instance-mode) - based on this, try to create a local testing ground where you embed some sketches into a page!
+
+Keep in mind that one of the most important uses of p5.js is to create interactive works that can be embedded in the browser with a <script> tag. As you noticed the <iframe> method is already supported by the p5.js Editor “share” option, so in proposals for this project we’re interested in what you can imagine as a more fully-featured approach, so more focus on what’s possible with <script> would be exciting to see.
 
 In the case of the friendly sketch embedder project, using the p5.js Editor to make some sketches and then trying to embed them using existing tools/methods would be a good way to get familiar with various tools. Use the p5.js reference to explore different functionalities, and also use Examples and Tutorials on the websites to make more complex sketches to see how they work, and if some are more difficult to embed than others.
 
@@ -50,10 +69,37 @@ When we were discussing this project, we envisioned some balance of using some o
 
 ## [User-Friendly Features in the p5.js Editor](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#user-friendly-features-in-the-p5js-editor)
 
+This is a project idea is one we expect to be around Medium difficulty, and also has (like all the projects on the list!) great community impact potential. If you’re more excited in crafting an end-user-facing feature, this may be the right project for you to consider.
+
+Let’s say you have a feature idea related to this project. How to explore this idea?
+
+1. First, what’s the **motivation**? Identify a concrete problem / use case. Them, can you find sketches or perhaps [community libraries](https://p5js.org/libraries/) that have examples that can demonstrate the issue that you’re describing? [VSCode is already used for p5.js](https://p5js.org/tutorials/setting-up-your-environment/) and offers more advanced code editing. The web editor is specifically offering a very simple environment that is easy to share and easy to get started with. Thus, a proposal of this feature could directly consider: is the motivation of this feature consistent with how the p5.js Editor is used by the community? (If there are other motivations you can think of, we are open to fresh perspectives!)
+
+2. So with the above in mind: what are the **technical possibilities**, how difficult would they be to implement, and how difficult would they be to maintain over time? The p5.js Editor is mostly volunteer-maintained, and so as you consider maintainability, it might be useful to look through [the “Needs Discussion” issues](https://github.com/processing/p5.js-web-editor/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Status%3A%20Needs%20Discussion%22).
+
+For a proposal, you don’t actually need an answer yet, but rather diving deeper into the pros and cons of each approach. For example, running something directly in the browser can be very helpful for educational contexts which tend to have challenges with overuse of wifi by too many machines for too many tasks. So anything that needs really quick and smooth UX benefits from doing as much locally as possible.
+
+Also, with any of these approaches, anyone writing a proposal about this project is welcome to think beyond autocompletion; consider what information would be most helpful. For possible ideas, you can check out [the p5.js 2.0 updates thread](https://github.com/processing/p5.js/issues/7488) where there is a lot of discussion about how best to support users of p5.js 1.x to become familiar with major new changes in p5.js 2.0. Is one of the technical solutions to autocomplete (local static analysis) that can help (such as noticing use of preload with 2.x)?
+
+Thinking about existing UX and how to improve it, and thinking about different use-cases is a great start! The p5.js Editor is used by artists, students (in classrooms and beyond), and teachers; and by people at different levels. When considering the project list, we discussed this project as either updating the autocomplete widget, or adding a custom context menu widget. A custom context menu would be something that comes up when a user right-clicks, so it’s a very different kind of tool than the autocomplete, with different technical UX possibilities.
+
+Please feel free to think creatively about what’s possible here! Only if it’s informative or inspiring, feel free to check out the PRs that introduced the existing hinter (former GSoC project, in fact!):
+
+* [Autocomplete Hinter original](https://github.com/processing/p5.js-web-editor/pull/1873)
+* [Autocomplete Hinter ++](https://github.com/processing/p5.js-web-editor/pull/2236)
+
+This project could also have a different scope depending on what is being proposed: 90H-175H.
+
 ## [Approachable Accessibility for p5.js Editor Contributors](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#approachable-accessibility-for-p5js-editor-contributors)
+
+It would be totally in the spirit of the project to propose something more extensive/integrated. We marked it as “Easy/Medium” because we were thinking about how this project could benefit from the input of someone who is interested in web accessibility, but is also new to it - so they can more easily have an intuition on what motivated newcomer contributors might struggle with.
+
+So as you’re putting together a proposal, you can make a list of everything you’re finding confusing about web accessibility implementation. The ARIA roles implementation as a starting point for this project is also meant to be a bridge like this, but you certainly don’t need to start coding. One place to look would be closed issues on the p5.js Editor related to accessibility, and reading through what was easy and hard. Another place would be to look for inspiration beyond the p5.js ecosystem for ways web accessibility testing happens.
 
 ## [Bring Visual Tests to Processing](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#bring-visual-tests-to-processing)
 
 ## [Code Translation between Processing Sound and p5.sound.js](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#code-translation-between-processing-sound-and-p5soundjs)
 
 ## [Friendly p5.js Reference Translation Tasks](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#friendly-p5js-reference-translation-tasks)
+
+You can check out [open “Translation” issues](https://github.com/processing/p5.js-website/issues?q=is%3Aissue%20state%3Aopen%20label%3ATranslation) to get a sense of how translation has to be managed currently. This project idea is one that we expect to be medium/hard in difficulty, and that the technical solution is something we are very open to. The current system first generates part of the website (the reference) from the core library code (documentation.js); then the .mdx files in English are built from that; then each language translation is manually added. Thus, updates to content require manual checking of what needs to be updated and where. Meanwhile, translation is typically one of the best ways for newcomers to get involved in open-source, so making any aspect of this much smoother would be really impactful in the community, and could even make it possible to [expand language support](https://github.com/processing/p5.js-website/issues/640)! So if you’re interested in working with multiple repositories, an integrated workflow over multiple technologies (see the stack in the ideas list), and if you can feel yourself excitedly imagining multiple possible engineering solutions to try out, then this could be the right project for you to consider.
