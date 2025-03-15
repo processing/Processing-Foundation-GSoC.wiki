@@ -92,6 +92,8 @@ This project could also have a different scope depending on what is being propos
 
 ## [Approachable Accessibility for p5.js Editor Contributors](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#approachable-accessibility-for-p5js-editor-contributors)
 
+In the skills, we write “Familiarity with digital accessibility (a11y); TypeScript; and/or documentation.js/JSDoc can **be a plus**.” - these are topics that might be informative depending on what direction you want to take your proposal. So if it’s something you’re interested in, you could look into the topic a bit as you’re working on the proposal, but it’s up to you whether you look into it or how deeply. If you do have these skills/interests, it’s great to mention them in your proposal, but they **are not required!**
+
 It would be totally in the spirit of the project to propose something more extensive/integrated. We marked it as “Easy/Medium” because we were thinking about how this project could benefit from the input of someone who is interested in web accessibility, but is also new to it - so they can more easily have an intuition on what motivated newcomer contributors might struggle with.
 
 So as you’re putting together a proposal, you can make a list of everything you’re finding confusing about web accessibility implementation. The ARIA roles implementation as a starting point for this project is also meant to be a bridge like this, but you certainly don’t need to start coding. One place to look would be closed issues on the p5.js Editor related to accessibility, and reading through what was easy and hard. Another place would be to look for inspiration beyond the p5.js ecosystem for ways web accessibility testing happens.
@@ -99,6 +101,13 @@ So as you’re putting together a proposal, you can make a list of everything yo
 ## [Bring Visual Tests to Processing](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#bring-visual-tests-to-processing)
 
 ## [Code Translation between Processing Sound and p5.sound.js](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#code-translation-between-processing-sound-and-p5soundjs)
+
+This could be a really impactful project (as they all would be!) and (as with all of them:) we are open to your ideas. You can check out [existing tutorials](https://processing.org/tutorials/sound/#music-and-sound-programming-in-the-arts) where Processing sound is used but can’t be demonstrated in the browser. How can you approach translating that Processing code into p5.sound.js code? If you haven’t played with p5.sound.js and Processing sound yet, that would be a great starting point too, to understand where they overlap and where they don’t:
+
+* [p5.sound.js](https://github.com/processing/p5.sound.js) and [some examples](https://editor.p5js.org/thomasjohnmartinez/collections/Dp0zGclVL)
+* [Processing sound reference](https://processing.org/reference/libraries/sound/index.html)
+
+This project in particular requires thinking creatively about how to translate creative/artistic/musical code between different environments and devices that might have different capabilities.
 
 ## [Friendly p5.js Reference Translation Tasks](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#friendly-p5js-reference-translation-tasks)
 
