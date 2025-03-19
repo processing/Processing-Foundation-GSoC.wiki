@@ -34,6 +34,10 @@ You’re welcome to ask questions (also quite detailed ones) [on Discourse](http
 
 The proposal itself is very important. We are looking for your creativity and detail in proposing technical work and planning it our before actually doing it. As the “proposal” section in this [example GSoC Template](https://cyber.harvard.edu/gsoc/Application_Template) suggests: “Explain what algorithms/technologies you intend to use/study (if any). You can also include links to additional details like diagrams, etc., outlining your ideas acting as supplementary information for your proposal outside of this scope.” and “How do you plan to spend your summer? … The project plan and its timeline will form a significant part of the assessment of your application, as well as mid-term and final evaluations.”
 
+Overall, a proposal probably should be 3-6 pages. You should justify the use of particular tools, but it’s not just technical considerations. For example, if you’re more familiar with tool X, that is also a pro (because it makes your timeline more realistic); or if tool Y is very technically robust but is really hard to use and understand, that is a con (because it could make your work harder to share and maintain with the wider community).
+
+Please do not include AI-generate pro/con lists, these are often very generic and don’t contain important considerations. Decisions on what tools to use and how to move forward are the heart of technical work, so we’re interested in hearing how you would approach it. Any structure is fine, whatever helps you present your idea best.
+
 # How do get started on contribution?
 
 If you’d like to dig further into the open issues on GitHub, here are some help wanted and good first issues in each of the project repositories:
@@ -74,6 +78,8 @@ In the case of the friendly sketch embedder project, using the p5.js Editor to m
 When we were discussing this project, we envisioned some balance of using some of the many tools/methods out there, and building something stand-alone so that it could be really user-friendly and straightforward.
 
 Because this particular project is pretty stand-alone, you can propose any framework that supports your vision. It’s important the p5.js sketches can be robustly embedded in that website, so that’s something to consider when making your proposal. You can check out how embedding sketches with editable code currently works in the p5.js-website repository, as an example, if you’re curious; but this is very flexible.
+
+For this project, you can assume that the audience for the embedder is people in the community who already use or teach using p5.js, so they may not know all the p5.js features or details, but you can assume they do have sketches that they want to embed somewhere!
 
 ## [User-Friendly Features in the p5.js Editor](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#user-friendly-features-in-the-p5js-editor)
 
@@ -125,10 +131,22 @@ This could be a really impactful project (as they all would be!) and (as with al
 
 This project in particular requires thinking creatively about how to translate creative/artistic/musical code between different environments and devices that might have different capabilities.
 
+It might be helpful (keep in mind it’s outdated, so maybe not) to check out this older existing project that generally translates processing to p5.js: [website](https://dkessner.github.io/processing-p5-convert/) and [code](https://github.com/dkessner/processing-p5-convert) You’re welcome to suggest a tool, or build in time to research transpiler tools into the timeline.
+
 ## [Friendly p5.js Reference Translation Tasks](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#friendly-p5js-reference-translation-tasks)
+
+At the stage of writing the proposal, please present your ideas on how the development process should look like. The GH Actions would likely need to be added to the website repository, but keep in mind that it’s not obvious exactly when they should ring. For example, if documentation in core library changes (in p5.js repo) that should result in some kind of check whether translation is outdated in the website (p5.js-website repo) so there’s a number of different ways to do that kind of verification when the source of truth for some of the website (reference) is actually in another repo.
+
+Keep in mind that right now is the proposal stage, so it is not the time to add any actions to the repository, but you could test out ides about actions in isolated repositories.
 
 You can check out [open “Translation” issues](https://github.com/processing/p5.js-website/issues?q=is%3Aissue%20state%3Aopen%20label%3ATranslation) to get a sense of how translation has to be managed currently. This project idea is one that we expect to be medium/hard in difficulty, and that the technical solution is something we are very open to. The current system first generates part of the website (the reference) from the core library code (documentation.js); then the .mdx files in English are built from that; then each language translation is manually added. Thus, updates to content require manual checking of what needs to be updated and where. Meanwhile, translation is typically one of the best ways for newcomers to get involved in open-source, so making any aspect of this much smoother would be really impactful in the community, and could even make it possible to [expand language support](https://github.com/processing/p5.js-website/issues/640)! So if you’re interested in working with multiple repositories, an integrated workflow over multiple technologies (see the stack in the ideas list), and if you can feel yourself excitedly imagining multiple possible engineering solutions to try out, then this could be the right project for you to consider.
 
-Right now there are no automations around translation. If you check out [this current issue about translating the Code of Conduct](https://github.com/processing/p5.js-website/issues/708), you can get a sense for the current process, and maybe get some ideas of what might be helpful. Additionally to creating new translations is maintaining translations; such as the reference.
+Right now there are no automations around translation. If you check out [this current issue about translating the Code of Conduct](https://github.com/processing/p5.js-website/issues/708), you can get a sense for the current process, and maybe get some ideas of what might be helpful. Additional to creating new translations is maintaining translations; such as the reference.
 
-Proposals about translations should try to answer the question: **How can friendlier developer tools - such as GitHub automations - could help contributors work on translating documentation?**
+Proposals about translations should try to answer the question: **How can friendlier developer tools - such as GitHub automations - could help contributors work on translating documentation?** There’s actually already some other work on a web-based UI for translation in the website that can be used; what’s really needed in this project is a robust way to understand what needs to be translated and when.
+
+*More comments on what part to automate - workflow vs translation itself:*
+
+The reason to not replace manual translation is that fully automated translation can be worse in lower-resource (less data) languages or language pairs, and can lack nuance, even though it is already very good and getting better. More importantly, generated and auto-translated text can be more wordy and less precise than a manual translation. Right now, a fully automated translation is already available in Chrome, so if you can also experiment with using automated translation of technical documentation to check out where it works well and where it struggles.
+
+Lastly and most importantly, translation can be a wonderful way for total beginners with Open Source to get involved and learn GitHub and all the different Open Source tools - and to share their language with the community. Right now, you can see the website has only a few translations, and many people who would be happy to translate into their own languages as a community project! The aim of these automations is to support community access.
