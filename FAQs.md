@@ -37,6 +37,16 @@ You’re welcome to continue ask questions (also quite detailed ones) [on Discou
 
 # How are proposals evaluated?
 
+## Summary
+
+Both **technical understanding in the scope of your project** and **community values and process alignment** are very important, and both are necessary. Neither requires making PRs! You’re welcome to be creative in how you’re approaching showing each of these in the proposal.
+
+Regarding the technical side: a proposal that is **more realistic** is better than one that promises bigger results!
+
+Regarding the community side: please demonstrate having meaningfully engaged with PF online community spaces. Participating in the [Discourse thread](https://discourse.processing.org/t/gsoc-2023-join-the-processing-foundation-as-a-summer-of-code-contributor/40986/) is the easiest way to do this; other ways to participate include getting involved in GitHub issues and PRs, but please be mindful of the [contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) in each project.
+
+## More info
+
 The proposal itself is very important. We are looking for your creativity and detail in proposing technical work and planning it our before actually doing it. As the “proposal” section in this [example GSoC Template](https://cyber.harvard.edu/gsoc/Application_Template) suggests: “Explain what algorithms/technologies you intend to use/study (if any). You can also include links to additional details like diagrams, etc., outlining your ideas acting as supplementary information for your proposal outside of this scope.” and “How do you plan to spend your summer? … The project plan and its timeline will form a significant part of the assessment of your application, as well as mid-term and final evaluations.”
 
 Overall, a proposal probably should be 3-6 pages. You should justify the use of particular tools, but it’s not just technical considerations. For example, if you’re more familiar with tool X, that is also a pro (because it makes your timeline more realistic); or if tool Y is very technically robust but is really hard to use and understand, that is a con (because it could make your work harder to share and maintain with the wider community).
@@ -48,10 +58,6 @@ Selection will be taking the application as a whole. The proposal matters a lot,
 In addition to the proposal, we will consider all forms of contribution, as PF follows the all-contributors spec for both p5.js and Processing 4. The means that you can mention as contribution not only PRs, but also blog posts, events you might have hosted in the past, etc. Contribution also includes constructive participation in our online community spaces - that means GitHub issues as well as on Discourse.
 
 In the application, the purpose of contribution, like the purpose of research, is to show that you’ve gotten a little familiar with the technologies you’re proposing to work with and that you’re comfortable with the [code of conduct](https://editor.p5js.org/code-of-conduct) and [contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) that applies to the project you’re proposing about.
-
-Both these considerations (technical understanding in the scope of your project and community values and process alignment) are very important, and both are necessary. Neither requires making PRs! You’re welcome to be creative in how you’re approaching showing each of these in the proposal.
-
-Regarding the technical scope of the proposal: a proposal that is **more realistic** is better than one that promises bigger results!
 
 # How do get started on contribution?
 
