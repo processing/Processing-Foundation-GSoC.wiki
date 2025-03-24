@@ -2,7 +2,9 @@ This page covers GSoC 2025 FAQs! With many thanks to the prospective GSoC applic
 
 # How to get started? 
 
-Right now is the time to explore and to develop proposals. **After** proposals are submitted, some will be accepted, and **then** work can begin. So for now, please feel free to try things out and explore (and keep asking questions!), but **please do not work on the projects directly**.
+Right now is the time to explore and to develop proposals. To get feedback before final submission, please submit a [feedback request](https://docs.google.com/forms/d/e/1FAIpQLSeviyMMr1f4X_UaJv3J9fAymkBKunt1eggaxdTEoYASV30xwg/viewform) between March 24 and April 1. Final submission via GSoC website is due April 8 (please check the time and timezone of this deadline as well!)
+
+**After** proposals are submitted, some will be accepted, and **then** work can begin. So for now, please feel free to try things out and explore (and keep asking questions!), but **please do not work on the projects directly**.
 
 We suggest getting familiar with the part of the code and ecosystem more relevant to the project you’d be interested in. Each project lists which codebase it is related to. If you find a good first issue that is relevant to your interests, go ahead and comment your interest!
 
