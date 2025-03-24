@@ -28,7 +28,10 @@ You can start putting your proposal together, and we'd suggest to first envision
 
 The time to submit proposals will be March 24 - April 8. Just before then, we'll post [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) **and here** instructions on how to send in your draft to us for individual feedback with the relevant mentors. That way, **if you have a proposal ready at that time**, you can get a round of feedback from the mentors before submitting in to GSoC directly.
 
-You’re welcome to ask questions (also quite detailed ones) [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854) until March 24th, and we'll do my best to answer them. I am sure many questions also apply to others, so that’s why we are taking this grouped Q&A approach to answering them. Then, if you have a draft ready by March 24th, you can have an opportunity to get feedback before final submission.
+
+To get feedback before final submission, please submit a [feedback request](https://docs.google.com/forms/d/e/1FAIpQLSeviyMMr1f4X_UaJv3J9fAymkBKunt1eggaxdTEoYASV30xwg/viewform) between March 24 and April 1.
+
+You’re welcome to continue ask questions (also quite detailed ones) [on Discourse](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854), and we'll do my best to answer them. I am sure many questions also apply to others, so that’s why we are taking this grouped Q&A approach to answering them. The public Discourse thread is still the fastest way to get your questions answered - but the above form is an opportunity to get some input on your specific application from mentors as well.
 
 # How are proposals evaluated?
 
@@ -37,6 +40,16 @@ The proposal itself is very important. We are looking for your creativity and de
 Overall, a proposal probably should be 3-6 pages. You should justify the use of particular tools, but it’s not just technical considerations. For example, if you’re more familiar with tool X, that is also a pro (because it makes your timeline more realistic); or if tool Y is very technically robust but is really hard to use and understand, that is a con (because it could make your work harder to share and maintain with the wider community).
 
 Please do not include AI-generate pro/con lists, these are often very generic and don’t contain important considerations. Decisions on what tools to use and how to move forward are the heart of technical work, so we’re interested in hearing how you would approach it. Any structure is fine, whatever helps you present your idea best.
+
+Selection will be taking the application as a whole. The proposal matters a lot, and a good proposal is one that showcases your idea, and reflects that you’ve done some research (for example, understanding some relevant GitHub issues or commits to find out what specific decisions have been made in the past and why, and what are the concrete challenges of implementing your idea in specific.)
+
+In addition to the proposal, we will consider all forms of contribution, as PF follows the all-contributors spec for both p5.js and Processing 4. The means that you can mention as contribution not only PRs, but also blog posts, events you might have hosted in the past, etc. Contribution also includes constructive participation in our online community spaces - that means GitHub issues as well as on Discourse.
+
+In the application, the purpose of contribution, like the purpose of research, is to show that you’ve gotten a little familiar with the technologies you’re proposing to work with and that you’re comfortable with the [code of conduct](https://editor.p5js.org/code-of-conduct) and [contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) that applies to the project you’re proposing about.
+
+Both these considerations (technical understanding in the scope of your project and community values and process alignment) are very important, and both are necessary. Neither requires making PRs! You’re welcome to be creative in how you’re approaching showing each of these in the proposal.
+
+Regarding the technical scope of the proposal: a proposal that is **more realistic** is better than one that promises bigger results!
 
 # How do get started on contribution?
 
@@ -71,7 +84,7 @@ If you want to work on this project, one way to go about it is to investigate wh
 1. Editable editor with previews, like in the [p5.js reference](https://p5js.org/reference/p5/alpha/) or [the tutorials](https://p5js.org/tutorials/get-started/) - keep in mind that sometimes people want to include code; sometimes not editable; sometimes not at all. Sometimes people might want multiple sketches on a page with different settings; if it’s a sketch that makes sound, for example, when should it autoplay or not?
 2. More details on [instance vs global mode](https://github.com/processing/p5.js/wiki/Global-and-instance-mode) - based on this, try to create a local testing ground where you embed some sketches into a page!
 
-Keep in mind that one of the most important uses of p5.js is to create interactive works that can be embedded in the browser with a <script> tag. As you noticed the <iframe> method is already supported by the p5.js Editor “share” option, so in proposals for this project we’re interested in what you can imagine as a more fully-featured approach, so more focus on what’s possible with <script> would be exciting to see.
+Keep in mind that one of the most important uses of p5.js is to create interactive works that can be embedded in the browser with a <script> tag. As you noticed the <iframe> method is already supported by the p5.js Editor “share” option, so in proposals for this project we’re interested in what you can imagine as a more fully-featured approach, so more focus on what’s possible with <script> would be exciting to see. If you use an iframe, you’re limited in being able to control sketches or have them potentially interact in some interesting way with each other or the site. If you don’t use an iframe, you can’t update your sketch from the Editor directly. If you use script tags and attach to a div, you need to use instance mode which can be a barrier to entry for beginners. If you’re an educator, then including the code and making it editable is also desired, and that’s different technically as well. Various examples have been mentioned on this thread before, too, and these may be helpful to check out!
 
 In the case of the friendly sketch embedder project, using the p5.js Editor to make some sketches and then trying to embed them using existing tools/methods would be a good way to get familiar with various tools. Use the p5.js reference to explore different functionalities, and also use Examples and Tutorials on the websites to make more complex sketches to see how they work, and if some are more difficult to embed than others.
 
@@ -102,7 +115,7 @@ Please feel free to think creatively about what’s possible here! Only if it’
 * [Autocomplete Hinter original](https://github.com/processing/p5.js-web-editor/pull/1873)
 * [Autocomplete Hinter ++](https://github.com/processing/p5.js-web-editor/pull/2236)
 
-This project could also have a different scope depending on what is being proposed: 90H-175H.
+This project could also have a different scope depending on what is being proposed: 90H-175H. 
 
 ## [Approachable Accessibility for p5.js Editor Contributors](https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2025)#approachable-accessibility-for-p5js-editor-contributors)
 
