@@ -10,7 +10,7 @@ For all of our projects, it's incredibly important that things are kept as simpl
 
 For more information about GSoC and instructions on how to apply, please see our 📄[README](https://github.com/processing/Processing-Foundation-GSoC/).
 
-🌸 Have questions about the organization or the projects? Check out the [GSoC 2025 Discourse thread](https://discourse.processing.org/t/suggestions-for-new-contributors-gsoc-2025/45641)! 🌸
+🌸 Have questions about the organization or the projects? Check out the [GSoC 2025 Discourse thread](https://discourse.processing.org/t/gsoc-2025-join-the-processing-foundation-as-a-summer-of-code-contributor/45854)! 🌸
 
 🌼 We're keeping the [**Frequently Asked Questions (FAQs)**](https://github.com/processing/Processing-Foundation-GSoC/wiki/FAQs) resource up-to-date with questions people have been asking, so if the thread is a bit too much to read through, start with the FAQs! 🌼 
 
