@@ -21,7 +21,7 @@ Interested? Great! We're excited to read all this year's projects. Below are som
 
 Whether your application focuses on one of the below ideas or a custom project, please keep the following in mind.
 
-* Do not rely on AI in your application or PRs: AI use in your application should be clearly disclosed based on our [GSoC AI usage guideline](https://github.com/processing/Processing-Foundation-GSoC?tab=readme-ov-file#ai-text-generation-policy). [Fully or largely AI-generated PRs may be closed, and are not in line with our [AI usage policy](https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md).
+* Do not rely on AI in your application or PRs: AI use in your application should be clearly disclosed based on our [GSoC AI usage guideline](https://github.com/processing/Processing-Foundation-GSoC?tab=readme-ov-file#ai-text-generation-policy). Fully or largely AI-generated PRs may be closed, and are not in line with our [AI usage policy](https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md).
 
 * PRs are not required, and PRs (and other activity in online community spaces) that consistently ignore contribution and community guidelines can actually make your proposal less likely to succeed. Before making any PR, please be sure to [read the contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) carefully.
 
