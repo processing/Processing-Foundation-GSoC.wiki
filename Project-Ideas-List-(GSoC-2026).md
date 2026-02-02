@@ -13,7 +13,7 @@ Interested? Great! We're excited to read all this year's projects. Below are som
 
 * [Please carefully review the GSoC timeline and guidelines](https://opensource.googleblog.com/2025/12/shape-future-with-google-summer-of-code.html)
 
-* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here. Be sure to use this template to improve your application.
+* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here. Be sure to use this template to improve your application, as well as details of the selection process.
 
 * It is possible to get feedback on your application before you submit. The final deadline to submit applications is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
 
@@ -29,16 +29,36 @@ Whether your application focuses on one of the below ideas or a custom project, 
 
 ## Project Ideas List
 
-These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research during your application. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above.
-
+These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research during your application. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above. We expect most applications to propose 175H/Medium sized projects, though if a different scope is well justified in the proposal, larger projects would also be considered.
 
 ### Color Debugging in the p5.js Editor
 
 ### Open API Documentation for the p5.js Editor
 
-### Full Texture Support for .mtl Files
+### Full Texture Support for `.mtl` Files
 
-### Continued Development of Translation Tracker Github Action
+This enhancement in the WEBGL sub-area of p5.js would increase reach and would make it easier for people to use pre-made 3D-models within their p5.js projects. Currently p5.js supports `.obj` files for 3D models with materials loaded from `.mtl` files but only vertex colors (`map_Kd`). Implementing this feature would involve proposing a new data structure capable of handling both 3D models and their associated textures, potentially multiple per model. You can review previous [discussion](https://github.com/processing/p5.js/issues/6924) and [work](https://github.com/processing/p5.js/pull/6710).
+
+Aim: A model can have multiple materials, each with its own texture. The structure needs to: (1) Store loaded textures per material, (2) Map materials to faces/vertices, (3) Handle multiple textures per model, (4) Support other MTL texture maps (map_Ka, map_Ks, map_Ns, map_Bump, etc.), (5) Handle models with mixed materials/textures.
+
+This would broaden access and creative possibilities, as users could use textured models from common sources, with more detailed and textured 3D models used by artists/creative technologists, and following  industry standards of supporting OBJ/MTL workflows.
+
+* Expected Outcomes: Full Texture support for pre-made 3D-models, including visual tests. 
+* Skills/tech: WEBGL,  JavaScript, Experience using p5.js 
+* Mentor: Diya Solanki
+* Size and Rating: 175H/300H, medium
+
+### Continued Development of Translation Tracker
+
+Propose an extension of the [Translation Tracker GitHub Action](https://github.com/processing/p5.js-website/tree/main/.github/actions/translation-tracker) on the p5.js reference website. This tooling supports community translation of the p5.js documentation across five languages (English, Spanish, Simplified Chinese, Korean, and Hindi).
+
+In your proposal, focus on extending and improving this translation tracker infrastructure. What would make it easier for new contributors to start translating? Potential directions include: expanding tracking to cover all content types, creating translation stub files to lower the barrier for new translators, improving issue-to-PR workflows (such as auto-closing issues when translations are merged), building a translation progress dashboard - or your own creative ideas! The p5.js community values human translation over automation, so the goal is tooling that assists translators rather than replaces them.
+
+* Expected Outcomes: Enhanced GitHub Action(s) and/or companion tooling in the p5.js [website repository](https://github.com/processing/p5.js-website) that improves the translation contributor experience and helps increase documentation coverage across supported languages.
+* Skills/tech: JavaScript, Astro, Github Actions/Workflows; optional: JSDoc, documentation.js
+* Mentor: Divyansh Srivastava
+* Size and Rating: 175H, Medium
+
 
 ### Extend Tests in Processing4
 
