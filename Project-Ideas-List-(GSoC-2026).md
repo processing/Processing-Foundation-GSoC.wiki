@@ -37,7 +37,7 @@ Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified c
 
 * Expected Outcomes: Improve accessibility of shader programming education resources by surfacing the most foundational debugging tool - eyedropper - in a clear and easy to use place.
 * Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
-* Mentor: Diya Solanki, Claudine Chen
+* Mentor: Diya Solanki (application review supported by Claudine Chen)
 * Size and Rating: 175H, Medium
 
 ### E2E Testing for the p5.js Web Editor
@@ -65,7 +65,7 @@ The [web editor project](https://github.com/processing/p5.js-web-editor) is unde
     * Prior experience with the p5.js web editor is preferred, so that the mentee can drive the proposal of core user flows
     * Some experience with product-management is not necessary, but preferred. Desire to grow in product-management is preferred, as the mentee will exercise these skills in the proposal of core user flows.
     * Some prior experience with Github Actions is not necessary, but preferred. Can be learned during the project.
-* Mentor: Claire Peng, Claudine Chen
+* Mentor: Claire Peng (application review supported by Claudine Chen)
 * Size and Rating: 175H Medium
 
 Useful links:
@@ -85,7 +85,7 @@ This would broaden access and creative possibilities, as users could use texture
 
 * Expected Outcomes: Full Texture support for pre-made 3D-models, including visual tests. 
 * Skills/tech: WEBGL,  JavaScript, Experience using p5.js 
-* Mentor: Diya Solanki, Claudine Chen
+* Mentor: Diya Solanki (application review supported by Claudine Chen)
 * Size and Rating: 175H/300H, medium
 
 ### Continued Development of Translation Tracker
@@ -123,6 +123,6 @@ L5 (L5lua.org) is a new Processing-inspired creative coding library in Lua and b
 Both p5.js and Processing support sound synthesis, playback, and analysis, but only p5.js does it directly in the web browser with [p5.sound.js](https://github.com/processing/p5.sound.js). An automated tool or interface for converting [Processing Sound](https://processing.org/reference/libraries/sound/index.html) to p5.sound.js and vice versa would benefit both communities: Processing Sound users could more easily share work on the web, and p5.sound.js users could more easily adapt their sketches to a wide variety of devices. We are especially excited about creative approaches to the problem of sharing sound sketches across the ecosystem even if they are not specifically translating code!
 
 * Expected Outcomes: A possible technical outcome could be a standalone interactive webpage with user-friendly settings that helps convert Processing Sound sketches into p5.sound.js sketches, and vice versa. The community impact extends to both users of Processing Sound and p5.sound.js, and to current and future contributors!
-* Possible Mentors: Kevin Stadler, Lee Tusman
+* Possible Mentors: Kevin Stadler (application review supported by Lee Tusman)
 * Skills: experience with both Java and JavaScript essential; optionally: some familiarity with p5.sound.js, Processing Sound, or Web Audio technologies can be a plus
 * Size and Rating: 175H, Medium
