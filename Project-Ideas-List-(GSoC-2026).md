@@ -17,7 +17,7 @@ Interested? Great! We're excited to read all this year's projects. Below are som
 
 * It is possible to get feedback on your application before you submit. The final deadline to submit applications is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
 
-# Important Notes
+## Important Notes
 
 Whether your application focuses on one of the below ideas or a custom project, please keep the following in mind.
 
