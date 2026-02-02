@@ -37,7 +37,7 @@ Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified c
 
 * Expected Outcomes: Improve accessibility of shader programming education resources by surfacing the most foundational debugging tool - eyedropper - in a clear and easy to use place.
 * Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
-* Mentor: Diya Solanki
+* Mentor: Diya Solanki, Claudine Chen
 * Size and Rating: 175H, Medium
 
 ### E2E Testing for the p5.js Web Editor
@@ -65,7 +65,7 @@ The [web editor project](https://github.com/processing/p5.js-web-editor) is unde
     * Prior experience with the p5.js web editor is preferred, so that the mentee can drive the proposal of core user flows
     * Some experience with product-management is not necessary, but preferred. Desire to grow in product-management is preferred, as the mentee will exercise these skills in the proposal of core user flows.
     * Some prior experience with Github Actions is not necessary, but preferred. Can be learned during the project.
-* Mentor: Claire Peng
+* Mentor: Claire Peng, Claudine Chen
 * Size and Rating: 175H Medium
 
 Useful links:
@@ -85,7 +85,7 @@ This would broaden access and creative possibilities, as users could use texture
 
 * Expected Outcomes: Full Texture support for pre-made 3D-models, including visual tests. 
 * Skills/tech: WEBGL,  JavaScript, Experience using p5.js 
-* Mentor: Diya Solanki
+* Mentor: Diya Solanki, Claudine Chen
 * Size and Rating: 175H/300H, medium
 
 ### Continued Development of Translation Tracker
