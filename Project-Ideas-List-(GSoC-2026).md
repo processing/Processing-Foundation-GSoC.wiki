@@ -13,7 +13,7 @@ Interested? Great! We're excited to read all this year's projects. Below are som
 
 * [Please carefully review the GSoC timeline and guidelines](https://opensource.googleblog.com/2025/12/shape-future-with-google-summer-of-code.html)
 
-* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here. Be sure to use this template to improve your application, as well as details of the selection process.
+* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here, as well as details of the selection process. Be sure to use this template to improve your application.
 
 * It is possible to get feedback on your application before you submit. The final deadline to submit applications is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
 
