@@ -31,9 +31,49 @@ Whether your application focuses on one of the below ideas or a custom project, 
 
 These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research during your application. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above. We expect most applications to propose 175H/Medium sized projects, though if a different scope is well justified in the proposal, larger projects would also be considered.
 
-### Color Debugging in the p5.js Editor
+### Eyedropper Color Debugging in the p5.js Editor
 
-### Open API Documentation for the p5.js Editor
+Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified console log pane. This project would require a design proposal, as well as a plan for iteration. It came up during discussion of the new p5.strands feature ([read more](https://beta.p5js.org/tutorials/intro-to-p5-strands/)), that it would be helpful to show the RGBA channel values, each in 0-1 range, when user hovers on any pixels in the canvas with the mouse. An eyedropper tool may be helpful for any type of sketch, but since it is especially important for shader programming, the focus would be on 0,1 range. It would be important to consider how to turn this debugging feature on or off to not interfere with the sketch; for example, you can review how injection is used currently by the Accessibility Settings in the editor. 
+
+* Expected Outcomes: Improve accessibility of shader programming education resources by surfacing the most foundational debugging tool - eyedropper - in a clear and easy to use place.
+* Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
+* Mentor: Diya Solanki
+* Size and Rating: 175H, Medium
+
+### E2E Testing for the p5.js Web Editor
+
+The [web editor project](https://github.com/processing/p5.js-web-editor) is undergoing some current and future refactor work (eg. Typescript Migration, self-hosting support). In order to prevent silent regressions, we should update the existing automated end-to-end tests to be more comprehensive, use more current technologies (Playwright or Cypress) and cover key front-end user-flows. These user flows will be defined by the mentee and mentor, but the definition will be driven primarily by the mentee. The new e2e test suite should be able to be run locally by contributors, and be automatically run on every PR into ‘development’.
+
+* Expected Outcomes: At the completion of this project, new PRs into the ‘develop’ branch of the p5js Web Editor will trigger a new test suite called ‘e2e’ to run on CI, which covers a set of core user flows, as defined between the mentee and mentor. The test will include some integration with a test database for users & projects.
+  * Examples of core user flows could include:
+  * Unauthenticated flow:
+    * Can write code and run previews of sketches without logging in
+    * Will see prompt to sign up when they try to save a sketch
+    * Can download a sketch without logging in
+  * Authenticated flow:
+    * Can write code and run previews of sketches 
+    * Can save sketches, and see their changes reflected upon re-navigating to the saved sketch
+    * Can edit existing sketches and save them.
+    * Can log out
+  * Any core user flows that have not been implemented yet are documented in a designated section in ‘Contributing’ docs & clearly defined for other contributors to pick up.
+* Skills/tech: 
+  * Required:
+    * Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
+    * This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
+    * Ability to empathize with non-technical users & communicate technical details in non-technical language
+  * Preferred:
+    * Prior experience with the p5.js web editor is preferred, so that the mentee can drive the proposal of core user flows
+    * Some experience with product-management is not necessary, but preferred. Desire to grow in product-management is preferred, as the mentee will exercise these skills in the proposal of core user flows.
+    * Some prior experience with Github Actions is not necessary, but preferred. Can be learned during the project.
+* Mentor: Claire Peng
+* Size and Rating: 175H Medium
+
+Useful links:
+* [Current frontend ‘integration’ test](https://github.com/processing/p5.js-web-editor/blob/develop/client/index.integration.test.jsx) 
+  * This current test is only a snapshot of the components on the web editor, so it does not yet cover ‘end-to-end’ user flows. 
+  * We are aiming to simulate all the actions a user would take, and things they would see, in a user flow.
+  * Please see Playwright or Cypress documentation for more examples.
+* [Current ‘test’ workflow definition](https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows)
 
 ### Full Texture Support for `.mtl` Files
 
