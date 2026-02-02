@@ -102,7 +102,7 @@ In your proposal, focus on extending and improving this translation tracker infr
 
 ### Extend Tests in Processing4
 
-We would like to extend the testing ecosystem for Processing4 to eventually include extensive unit tests, integration tests, end-to-end tests, and visual regression tests. Tests are important to ensuring there are few regressions as we develop and maintain the codebase. What experience do you already have in developing tests for an application? Currently, Processing4 already includes both unit and visual regression tests. A strong proposal is based on and effectively extends the existing testing infrastructure. We invite you to suggest your own scope and focus, and will prioritize a realistic proposal over an ambitious one.
+We would like to extend the testing ecosystem for [Processing4](https://github.com/processing/processing4) to eventually include extensive unit tests, integration tests, end-to-end tests, and visual regression tests. Tests are important to ensuring there are few regressions as we develop and maintain the codebase. What experience do you already have in developing tests for an application? Currently, Processing4 already includes both unit and visual regression tests. A strong proposal is based on and effectively extends the existing testing infrastructure. We invite you to suggest your own scope and focus, and will prioritize a realistic proposal over an ambitious one.
 
 * Expected Outcomes: Additional tests that can run for Processing4 locally and as a part of CI/CD
 * Possible Mentors: [Claudine Chen](https://mingness.github.io/)
@@ -111,10 +111,10 @@ We would like to extend the testing ecosystem for Processing4 to eventually incl
 
 ### Expanding L5: Sound, Video and Core Improvements 
 
-L5 (L5lua.org) is a new Processing-inspired creative coding library in Lua and built on the LÖVE/Love2d framework designed for longevity and low-resource computing. This project focuses on expanding L5’s capabilities through new sound and video libraries, improving a programmer’s experience with better error messages, and achieving feature parity with Processing/[p5.js](http://p5.js/) core functionality.
+L5 (L5lua.org) is a new Processing-inspired creative coding library in Lua and built on the LÖVE/Love2d framework designed for longevity and low-resource computing. This project focuses on expanding L5’s capabilities through new sound and video libraries, improving a programmer’s experience with better error messages, and achieving feature parity with Processing/p5.js core functionality.
 
-* Expected Outcomes: Possible outcomes include building out L5sound and L5video libraries, implementing friendly error messages to improve the beginner experience, and debugging/fixing errors to achieve feature parity with Processing/[p5.js](http://p5.js/). Additional work could involve improving bezier curves, adding stateful styles to push()/pop() transformation matrices, expanding input/output options (JSON), and contributing to documentation.
-* Skills/tech: Experience with [p5.js](http://p5.js/) and/or Processing essential; Familiarity with Lua programming and the LÖVE/Love2d framework a plus but not required. Optional: experience with [p5.sound.js](http://p5.sound.js/), Processing Sound library, or audio/video programming. 
+* Expected Outcomes: Possible outcomes include building out L5sound and L5video libraries, implementing friendly error messages to improve the beginner experience, and debugging/fixing errors to achieve feature parity with Processing/p5.js. Additional work could involve improving bezier curves, adding stateful styles to push()/pop() transformation matrices, expanding input/output options (JSON), and contributing to documentation.
+* Skills/tech: Experience with p5.js and/or Processing essential; Familiarity with Lua programming and the LÖVE/Love2d framework a plus but not required. Optional: experience with p5.sound.js, Processing Sound library, or audio/video programming. 
 * Mentor: [Lee Tusman](https://leetusman.com/)
 * Size and Rating: 175H Medium
 
