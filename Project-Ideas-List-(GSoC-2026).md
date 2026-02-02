@@ -5,7 +5,7 @@ Our mission at the Processing Foundation is to promote software learning within 
 To learn more about the Processing Foundation, see our official website at [processingfoundation.org](https://processingfoundation.org/).
 
 
-## Feedback & Application Process
+## Feedback & Proposal Process
 
 Interested? Great! We're excited to read all this year's projects. Below are some essential resources for all applicants.
 
@@ -13,15 +13,15 @@ Interested? Great! We're excited to read all this year's projects. Below are som
 
 * [Please carefully review the GSoC timeline and guidelines](https://opensource.googleblog.com/2025/12/shape-future-with-google-summer-of-code.html)
 
-* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here, as well as details of the selection process. Be sure to use this template to improve your application.
+* Right now, project proposal applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here, as well as details of the selection process. Be sure to use this template to improve your application.
 
-* It is possible to get feedback on your application before you submit. The final deadline to submit applications is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
+* It is possible to get feedback on your proposals before you submit. The final deadline to submit proposals is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
 
 ## Important Notes
 
-Whether your application focuses on one of the below ideas or a custom project, please keep the following in mind.
+Whether your proposals focuses on one of the below ideas or a custom project, please keep the following in mind.
 
-* Do not rely on AI in your application or PRs: AI use in your application should be clearly disclosed based on our [GSoC AI usage guideline](https://github.com/processing/Processing-Foundation-GSoC?tab=readme-ov-file#ai-text-generation-policy). Fully or largely AI-generated PRs may be closed, and are not in line with our [AI usage policy](https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md).
+* Do not rely on AI in your proposal or PRs: AI use in your proposal should be clearly disclosed based on our [GSoC AI usage guideline](https://github.com/processing/Processing-Foundation-GSoC?tab=readme-ov-file#ai-text-generation-policy). Fully or largely AI-generated PRs may be closed, and are not in line with our [AI usage policy](https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md).
 
 * PRs are not required, and PRs (and other activity in online community spaces) that consistently ignore contribution and community guidelines can actually make your proposal less likely to succeed. Before making any PR, please be sure to [read the contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) carefully.
 
@@ -29,7 +29,7 @@ Whether your application focuses on one of the below ideas or a custom project, 
 
 ## Project Ideas List
 
-These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research during your application. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above. We expect most applications to propose 175H/Medium sized projects, though if a different scope is well justified in the proposal, larger projects would also be considered.
+These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research while writing your proposal. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above. We expect most applications to propose 175H/Medium sized projects, though if a different scope is well justified in the proposal, larger projects would also be considered.
 
 ### Eyedropper Color Debugging in the p5.js Editor
 
@@ -37,7 +37,7 @@ Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified c
 
 * Expected Outcomes: Improve accessibility of shader programming education resources by surfacing the most foundational debugging tool - eyedropper - in a clear and easy to use place.
 * Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
-* Mentor: Diya Solanki (application review supported by Claudine Chen)
+* Mentor: Diya Solanki (proposal review supported by Claudine Chen)
 * Size and Rating: 175H, Medium
 
 ### E2E Testing for the p5.js Web Editor
@@ -65,7 +65,7 @@ The [web editor project](https://github.com/processing/p5.js-web-editor) is unde
     * Prior experience with the p5.js web editor is preferred, so that the mentee can drive the proposal of core user flows
     * Some experience with product-management is not necessary, but preferred. Desire to grow in product-management is preferred, as the mentee will exercise these skills in the proposal of core user flows.
     * Some prior experience with Github Actions is not necessary, but preferred. Can be learned during the project.
-* Mentor: Claire Peng (application review supported by Claudine Chen)
+* Mentor: Claire Peng (proposal review supported by Claudine Chen)
 * Size and Rating: 175H Medium
 
 Useful links:
@@ -85,7 +85,7 @@ This would broaden access and creative possibilities, as users could use texture
 
 * Expected Outcomes: Full Texture support for pre-made 3D-models, including visual tests. 
 * Skills/tech: WEBGL,  JavaScript, Experience using p5.js 
-* Mentor: Diya Solanki (application review supported by Claudine Chen)
+* Mentor: Diya Solanki (proposal review supported by Claudine Chen)
 * Size and Rating: 175H/300H, medium
 
 ### Continued Development of Translation Tracker
@@ -123,6 +123,6 @@ L5 (L5lua.org) is a new Processing-inspired creative coding library in Lua and b
 Both p5.js and Processing support sound synthesis, playback, and analysis, but only p5.js does it directly in the web browser with [p5.sound.js](https://github.com/processing/p5.sound.js). An automated tool or interface for converting [Processing Sound](https://processing.org/reference/libraries/sound/index.html) to p5.sound.js and vice versa would benefit both communities: Processing Sound users could more easily share work on the web, and p5.sound.js users could more easily adapt their sketches to a wide variety of devices. We are especially excited about creative approaches to the problem of sharing sound sketches across the ecosystem even if they are not specifically translating code!
 
 * Expected Outcomes: A possible technical outcome could be a standalone interactive webpage with user-friendly settings that helps convert Processing Sound sketches into p5.sound.js sketches, and vice versa. The community impact extends to both users of Processing Sound and p5.sound.js, and to current and future contributors!
-* Possible Mentors: Kevin Stadler (application review supported by Lee Tusman)
+* Possible Mentors: Kevin Stadler (proposal review supported by Lee Tusman)
 * Skills: experience with both Java and JavaScript essential; optionally: some familiarity with p5.sound.js, Processing Sound, or Web Audio technologies can be a plus
 * Size and Rating: 175H, Medium
