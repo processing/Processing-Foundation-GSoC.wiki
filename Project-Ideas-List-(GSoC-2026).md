@@ -4,11 +4,65 @@ Our mission at the Processing Foundation is to promote software learning within 
 
 To learn more about the Processing Foundation, see our official website at [processingfoundation.org](https://processingfoundation.org/).
 
-## Questions? Ask here!
 
-[This thread on our forum](https://discourse.processing.org/t/updates-about-gsoc-2026-org-application-in-progress/47450) is the best place to ask your questions.
+## Feedback & Application Process
+
+Interested? Great! We're excited to read all this year's projects. Below are some essential resources for all applicants.
+
+* [This thread on our forum](https://discourse.processing.org/t/updates-about-gsoc-2026-org-application-in-progress/47450) is the best place to ask your questions, org admins and mentors will regularly answer public questions!
+
+* [Please carefully review the GSoC timeline and guidelines](https://opensource.googleblog.com/2025/12/shape-future-with-google-summer-of-code.html)
+
+* Right now, applications are **not open** - we are in the process of applying as an organization. Once applications open, an applications **template** will be linked here. Be sure to use this template to improve your application.
+
+* It is possible to get feedback on your application before you submit. The final deadline to submit applications is March 31, and we will have a signup form to submit your drafts up to one week before. If you have a draft (even if it has parts missing! Even if it doesn't quite follow the template! Everything is OK at this stage.) ready before March 23rd, org admin(s) / mentor(s) will definitely review it. If you have a draft ready earlier, more than one round of review might be possible - but it depends on volume of requests, and is not guaranteed. We will do our best to support all applicants as well as we can!
+
+# Important Notes
+
+Whether your application focuses on one of the below ideas or a custom project, please keep the following in mind.
+
+* Do not rely on AI in your application or PRs: AI use in your application should be clearly disclosed based on our [GSoC AI usage guideline](https://github.com/processing/Processing-Foundation-GSoC?tab=readme-ov-file#ai-text-generation-policy). [Fully or largely AI-generated PRs may be closed, and are not in line with our [AI usage policy](https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md).
+
+* PRs are not required, and PRs (and other activity in online community spaces) that consistently ignore contribution and community guidelines can actually make your proposal less likely to succeed. Before making any PR, please be sure to [read the contributor guidelines](https://p5js.org/contribute/contributor_guidelines/) carefully.
+
+* We're especially interested in why you are interested in the idea you propose! Please include Processing or p5.js sketches you've worked on, or any other artistic or programming projects that help us understand your perspective.
 
 ## Project Ideas List
 
-Coming soon!
+These ideas indicate important areas of work across [p5.js Web Editor](https://github.com/processing/p5.js-web-editor), [p5.js JavaScript library](https://github.com/processing/p5.js), [p5.js Reference Website](https://github.com/processing/p5.js-website), [Processing4 Java library](https://github.com/processing/processing4/), and a new implementation of Processing/p5 in Lua, [L5](https://l5lua.org/). Creative interpretations or custom projects are welcome, but keep in mind that proposals very different from the below topics will require research during your application. In proposing custom projects, be sure to review carefully existing work, and get in touch using the forum above.
 
+
+### Color Debugging in the p5.js Editor
+
+### Open API Documentation for the p5.js Editor
+
+### Full Texture Support for .mtl Files
+
+### Continued Development of Translation Tracker Github Action
+
+### Extend Tests in Processing4
+
+We would like to extend the testing ecosystem for Processing4 to eventually include extensive unit tests, integration tests, end-to-end tests, and visual regression tests. Tests are important to ensuring there are few regressions as we develop and maintain the codebase. What experience do you already have in developing tests for an application? Currently, Processing4 already includes both unit and visual regression tests. A strong proposal is based on and effectively extends the existing testing infrastructure. We invite you to suggest your own scope and focus, and will prioritize a realistic proposal over an ambitious one.
+
+* Expected Outcomes: Additional tests that can run for Processing4 locally and as a part of CI/CD
+* Possible Mentors: [Claudine Chen](https://mingness.github.io/)
+* Skills required/preferred: Preferably, some familiarity with types of tests and writing tests in Java or another programming language. Some familiarity with Processing, so they have some idea of what we need tests for; also ideally familiarity with git and Github.
+* Size and Rating: 175H, Medium/Hard
+
+### Expanding L5: Sound, Video and Core Improvements 
+
+L5 (L5lua.org) is a new Processing-inspired creative coding library in Lua and built on the LÖVE/Love2d framework designed for longevity and low-resource computing. This project focuses on expanding L5’s capabilities through new sound and video libraries, improving a programmer’s experience with better error messages, and achieving feature parity with Processing/[p5.js](http://p5.js/) core functionality.
+
+* Expected Outcomes: Possible outcomes include building out L5sound and L5video libraries, implementing friendly error messages to improve the beginner experience, and debugging/fixing errors to achieve feature parity with Processing/[p5.js](http://p5.js/). Additional work could involve improving bezier curves, adding stateful styles to push()/pop() transformation matrices, expanding input/output options (JSON), and contributing to documentation.
+* Skills/tech: Experience with [p5.js](http://p5.js/) and/or Processing essential; Familiarity with Lua programming and the LÖVE/Love2d framework a plus but not required. Optional: experience with [p5.sound.js](http://p5.sound.js/), Processing Sound library, or audio/video programming. 
+* Mentor: [Lee Tusman](https://leetusman.com/)
+* Size and Rating: 175H Medium
+
+### Code Translation between Processing Sound and p5.sound.js
+
+Both p5.js and Processing support sound synthesis, playback, and analysis, but only p5.js does it directly in the web browser with [p5.sound.js](https://github.com/processing/p5.sound.js). An automated tool or interface for converting [Processing Sound](https://processing.org/reference/libraries/sound/index.html) to p5.sound.js and vice versa would benefit both communities: Processing Sound users could more easily share work on the web, and p5.sound.js users could more easily adapt their sketches to a wide variety of devices. We are especially excited about creative approaches to the problem of sharing sound sketches across the ecosystem even if they are not specifically translating code!
+
+* Expected Outcomes: A possible technical outcome could be a standalone interactive webpage with user-friendly settings that helps convert Processing Sound sketches into p5.sound.js sketches, and vice versa. The community impact extends to both users of Processing Sound and p5.sound.js, and to current and future contributors!
+* Possible Mentors: Kevin Stadler, Lee Tusman
+* Skills: experience with both Java and JavaScript essential; optionally: some familiarity with p5.sound.js, Processing Sound, or Web Audio technologies can be a plus
+* Size and Rating: 175H, Medium
