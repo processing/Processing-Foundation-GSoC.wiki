@@ -70,7 +70,7 @@ These user flows will be defined by the mentee and mentor, but the definition wi
 #### Skills/tech: 
 <details>
   <summary> 
-    <strong>Required:</strong>
+    Required:
   Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
   </summary>
 <i>
@@ -80,7 +80,7 @@ This is so that the mentee has good foundations for frontend selectors, so that 
 
 <details>
   <summary> 
-    <strong>Required:</strong>
+    Required: 
   Ability to empathize with non-technical users & communicate technical details in non-technical language
   </summary>
 
@@ -89,7 +89,7 @@ This is so that the mentee has good foundations for frontend selectors, so that 
 
 <details>
   <summary> 
-    <strong>Preferred:</strong>
+    Preferred:
   Prior experience with the p5.js web editor
   </summary>
 <i>So that the mentee can drive the proposal of core user flows.</i>
@@ -97,7 +97,7 @@ This is so that the mentee has good foundations for frontend selectors, so that 
 
 <details>
   <summary> 
-    <strong>Preferred:</strong>
+    Preferred:
   Some experience with product-management, or desire to grow in product management
   </summary>
   <i>The mentee will exercise these skills in the proposal of core user flows & in prioritising which flows to implement within the project timeframe </i>
@@ -105,7 +105,7 @@ This is so that the mentee has good foundations for frontend selectors, so that 
 
 <details>
   <summary> 
-    <strong>Preferred:</strong>
+   Preferred:
   Some prior experience with Github Actions is not necessary, but preferred.
   </summary>
   <i>Can be learned during the project.</i>
