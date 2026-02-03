@@ -71,7 +71,7 @@ These user flows will be defined by the mentee and mentor, but the definition wi
 - Some prior experience with Github Actions is preferred but not necessary and will be learned during the project.
 - Interest or experience in product-management is preferred but not necessary and will be learned during the project.
 
-**Mentor:** Claire Peng (proposal review supported by Claudine Chen)<br><br>
+**Mentor:** [Claire Peng](https://www.linkedin.com/in/pengclaire/) (proposal review supported by Claudine Chen)<br><br>
 **Size and Rating:** 175H Medium
 
 <details>
