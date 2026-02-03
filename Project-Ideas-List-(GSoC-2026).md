@@ -68,48 +68,11 @@ These user flows will be defined by the mentee and mentor, but the definition wi
 **Size and Rating:** 175H Medium
 
 #### Skills/tech: 
-<details>
-  <summary> 
-    Required:
-  Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
-  </summary>
-<i>
-This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
-</i>
-</details>
-
-<details>
-  <summary> 
-    Required: 
-  Ability to empathize with non-technical users & communicate technical details in non-technical language
-  </summary>
-
-  <i>This project is focused on defining flows from a user's perspective, rather than securing all the code that has been written so far, which may or may not be outdated/aligned with the best UX. The mentee may also want to discuss with the community what their most used user flows are, which consists of users from a variety of backgrounds.</i>
-</details>
-
-<details>
-  <summary> 
-    Preferred:
-  Prior experience with the p5.js web editor
-  </summary>
-<i>So that the mentee can drive the proposal of core user flows.</i>
-</details>
-
-<details>
-  <summary> 
-    Preferred:
-  Some experience with product-management, or desire to grow in product management
-  </summary>
-  <i>The mentee will exercise these skills in the proposal of core user flows & in prioritising which flows to implement within the project timeframe </i>
-</details>
-
-<details>
-  <summary> 
-   Preferred:
-  Some prior experience with Github Actions is not necessary, but preferred.
-  </summary>
-  <i>Can be learned during the project.</i>
-</details>
+- Prior experience with testing frontend code is required. Playwright or Cypress preferred, but experience with Vitest or Jest with frontend code will satisfy the requirement.
+- Ability to empathize with non-technical users & communicate technical details in non-technical language is required.
+- Prior experience with the p5.js web editor is preferred.
+- Some prior experience with Github Actions is preferred but not necessary and will be learned during the project.
+- Interest or experience in product-management is preferred but not necessary and will be learned during the project.
 
 <details>
   <summary><strong>Useful links</strong></summary>
