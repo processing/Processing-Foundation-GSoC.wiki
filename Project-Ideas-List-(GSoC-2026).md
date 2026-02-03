@@ -64,15 +64,15 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     - User can log out
 </details>
 
-**Mentor:** Claire Peng (proposal review supported by Claudine Chen)<br><br>
-**Size and Rating:** 175H Medium
-
 #### Skills/tech: 
 - Prior experience with testing frontend code is required. Playwright or Cypress preferred, but experience with Vitest or Jest with frontend code will satisfy the requirement.
 - Ability to empathize with non-technical users & communicate technical details in non-technical language is required.
 - Prior experience with the p5.js web editor is preferred.
 - Some prior experience with Github Actions is preferred but not necessary and will be learned during the project.
 - Interest or experience in product-management is preferred but not necessary and will be learned during the project.
+
+**Mentor:** Claire Peng (proposal review supported by Claudine Chen)<br><br>
+**Size and Rating:** 175H Medium
 
 <details>
   <summary><strong>Useful links</strong></summary>
