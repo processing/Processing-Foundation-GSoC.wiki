@@ -42,29 +42,70 @@ Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified c
 
 ### E2E Testing for the p5.js Web Editor
 
-The [web editor project](https://github.com/processing/p5.js-web-editor) is undergoing some current and future refactor work (eg. Typescript Migration, self-hosting support). In order to prevent silent regressions, we should update the existing automated end-to-end tests to be more comprehensive, use more current technologies (Playwright or Cypress) and cover key front-end user-flows. These user flows will be defined by the mentee and mentor, but the definition will be driven primarily by the mentee. The new e2e test suite should be able to be run locally by contributors, and be automatically run on every PR into ‘development’.
+The [p5.js Web Editor](https://github.com/processing/p5.js-web-editor) is undergoing some current and future refactor work (eg. Typescript Migration, self-hosting support). In order to prevent silent regressions, we should enhance the existing automated test suite to include end-to-end tests to cover key front-end user-flows.
 
-* Expected Outcomes: At the completion of this project, new PRs into the ‘develop’ branch of the p5js Web Editor will trigger a new test suite called ‘e2e’ to run on CI, which covers a set of core user flows, as defined between the mentee and mentor. The test will include some integration with a test database for users & projects.
-  * Examples of core user flows could include:
-  * Unauthenticated flow:
-    * Can write code and run previews of sketches without logging in
-    * Will see prompt to sign up when they try to save a sketch
-    * Can download a sketch without logging in
-  * Authenticated flow:
-    * Can write code and run previews of sketches 
-    * Can save sketches, and see their changes reflected upon re-navigating to the saved sketch
-    * Can edit existing sketches and save them.
-    * Can log out
-  * Any core user flows that have not been implemented yet are documented in a designated section in ‘Contributing’ docs & clearly defined for other contributors to pick up.
-* Skills/tech: 
-  * Required:
-    * Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
-    * This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
-    * Ability to empathize with non-technical users & communicate technical details in non-technical language
-  * Preferred:
-    * Prior experience with the p5.js web editor is preferred, so that the mentee can drive the proposal of core user flows
-    * Some experience with product-management is not necessary, but preferred. Desire to grow in product-management is preferred, as the mentee will exercise these skills in the proposal of core user flows.
-    * Some prior experience with Github Actions is not necessary, but preferred. Can be learned during the project.
+These user flows will be defined by the mentee and mentor, but the definition will be driven primarily by the mentee. The new e2e test suite should be able to be run locally by contributors, and be automatically run on every PR into ‘development’.
+
+<details>
+  <summary>
+    <strong>Expected Outcomes:</strong>
+    At the completion of this project, new PRs into the <code>develop</code> branch of the p5.js Web Editor will automatically trigger a new test suite called <code>e2e</code>. The test will include some integration with a test database for <code>users</code> & <code>projects</code>. Any core user flows that have not been implemented yet are documented in a designated section in ‘Contributing’ docs & clearly defined for other contributors to pick up.
+  </summary>
+
+- Examples of core user flows could include:
+  - Unauthenticated flow:
+    - User can write code and run previews of sketches without logging in
+    - User sees prompt to sign up when they try to save a sketch
+    - User can download a sketch without logging in
+  - Authenticated flow:
+    - User can write code and run previews of sketches
+    - User can save sketches, and see their changes reflected upon re-navigating to the saved sketch
+    - User can edit existing sketches and save them
+    - User can log out
+</details>
+ 
+#### Skills/tech: 
+<details>
+  <summary> 
+    <strong>Required:</strong>
+  Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
+  </summary>
+  - This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
+</details>
+
+<details>
+  <summary> 
+    <strong>Required:</strong>
+  Ability to empathize with non-technical users & communicate technical details in non-technical language
+  </summary>
+  - This project is focused on defining flows from a user's perspective, rather than securing all the code that has been written so far, which may or may not be outdated/aligned with the best UX.
+  - The mentee may also want to discuss with the community what their most used user flows are, which consists of users from a variety of backgrounds.
+</details>
+
+<details>
+  <summary> 
+    <strong>Preferred:</strong>
+  Prior experience with the p5.js web editor
+  </summary>
+  - So that the mentee can drive the proposal of core user flowsbackgrounds.
+</details>
+
+<details>
+  <summary> 
+    <strong>Preferred:</strong>
+  Some experience with product-management, or desire to grow in product management
+  </summary>
+  - The mentee will exercise these skills in the proposal of core user flows & in prioritising which flows to implement within the project timeframe
+</details>
+
+<details>
+  <summary> 
+    <strong>Preferred:</strong>
+  Some prior experience with Github Actions is not necessary, but preferred.
+  </summary>
+  - Can be learned during the project.
+</details>
+
 * Mentor: Claire Peng (proposal review supported by Claudine Chen)
 * Size and Rating: 175H Medium
 
@@ -74,6 +115,7 @@ Useful links:
   * We are aiming to simulate all the actions a user would take, and things they would see, in a user flow.
   * Please see Playwright or Cypress documentation for more examples.
 * [Current ‘test’ workflow definition](https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows)
+* [Playwright setup for Accessibility Testing on the p5js Documentation site - example of potential configuration for Playwright](https://github.com/processing/p5.js-website/pull/933)
 
 ### Full Texture Support for `.mtl` Files
 
@@ -96,7 +138,7 @@ In your proposal, focus on extending and improving this translation tracker infr
 
 * Expected Outcomes: Enhanced GitHub Action(s) and/or companion tooling in the p5.js [website repository](https://github.com/processing/p5.js-website) that improves the translation contributor experience and helps increase documentation coverage across supported languages.
 * Skills/tech: JavaScript, Astro, Github Actions/Workflows; optional: JSDoc, documentation.js
-* Mentor: Divyansh Srivastava
+* Mentor: Divyansh Srivastava (proposal reviews supported by Claire Peng)
 * Size and Rating: 175H, Medium
 
 
