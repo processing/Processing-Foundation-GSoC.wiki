@@ -46,13 +46,15 @@ The [p5.js Web Editor](https://github.com/processing/p5.js-web-editor) is underg
 
 These user flows will be defined by the mentee and mentor, but the definition will be driven primarily by the mentee. The new e2e test suite should be able to be run locally by contributors, and be automatically run on every PR into ‘development’.
 
+#### Expected Outcomes:
+- New PRs into the `develop` branch of the p5.js Web Editor will automatically trigger a new test suite called `e2e`
+- The test will include some integration with a test database for `users` & `projects`
+- Any core user flows that have not been implemented yet are documented in a designated section in ‘Contributing’ docs & clearly defined for other contributors to pick up.
+
 <details>
   <summary>
-    <strong>Expected Outcomes:</strong>
-    At the completion of this project, new PRs into the <code>develop</code> branch of the p5.js Web Editor will automatically trigger a new test suite called <code>e2e</code>. The test will include some integration with a test database for <code>users</code> & <code>projects</code>. Any core user flows that have not been implemented yet are documented in a designated section in ‘Contributing’ docs & clearly defined for other contributors to pick up.
+    Examples of core user flows could include:
   </summary>
-
-- Examples of core user flows could include:
   - Unauthenticated flow:
     - User can write code and run previews of sketches without logging in
     - User sees prompt to sign up when they try to save a sketch
