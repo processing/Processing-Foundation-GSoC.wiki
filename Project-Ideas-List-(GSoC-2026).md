@@ -63,14 +63,19 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     - User can edit existing sketches and save them
     - User can log out
 </details>
- 
+
+**Mentor:** Claire Peng (proposal review supported by Claudine Chen)
+**Size and Rating:** 175H Medium
+
 #### Skills/tech: 
 <details>
   <summary> 
     <strong>Required:</strong>
   Prior experience with testing frontend code. We will be using either Playwright or Cypress, but experience with Vitest or Jest with frontend code will satisfy the requirement.
   </summary>
-  - This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
+<i>
+This is so that the mentee has good foundations for frontend selectors, so that they can focus on developing the other skills below, and can independently draft the testing code.
+</i>
 </details>
 
 <details>
@@ -78,8 +83,8 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     <strong>Required:</strong>
   Ability to empathize with non-technical users & communicate technical details in non-technical language
   </summary>
-  - This project is focused on defining flows from a user's perspective, rather than securing all the code that has been written so far, which may or may not be outdated/aligned with the best UX.
-  - The mentee may also want to discuss with the community what their most used user flows are, which consists of users from a variety of backgrounds.
+
+  <i>This project is focused on defining flows from a user's perspective, rather than securing all the code that has been written so far, which may or may not be outdated/aligned with the best UX. The mentee may also want to discuss with the community what their most used user flows are, which consists of users from a variety of backgrounds.</i>
 </details>
 
 <details>
@@ -87,7 +92,7 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     <strong>Preferred:</strong>
   Prior experience with the p5.js web editor
   </summary>
-  - So that the mentee can drive the proposal of core user flowsbackgrounds.
+<i>So that the mentee can drive the proposal of core user flows.</i>
 </details>
 
 <details>
@@ -95,7 +100,7 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     <strong>Preferred:</strong>
   Some experience with product-management, or desire to grow in product management
   </summary>
-  - The mentee will exercise these skills in the proposal of core user flows & in prioritising which flows to implement within the project timeframe
+  <i>The mentee will exercise these skills in the proposal of core user flows & in prioritising which flows to implement within the project timeframe </i>
 </details>
 
 <details>
@@ -103,27 +108,29 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     <strong>Preferred:</strong>
   Some prior experience with Github Actions is not necessary, but preferred.
   </summary>
-  - Can be learned during the project.
+  <i>Can be learned during the project.</i>
 </details>
 
-* Mentor: Claire Peng (proposal review supported by Claudine Chen)
-* Size and Rating: 175H Medium
-
-
-
 <details>
-  <summary> 
-    <strong>Useful links:</strong
-  Some prior experience with Github Actions is not necessary, but preferred.
-  </summary>
+  <summary><strong>Useful links</strong></summary>
 
-- [Current frontend ‘integration’ test](https://github.com/processing/p5.js-web-editor/blob/develop/client/index.integration.test.jsx) 
-  - This current test is only a snapshot of the components on the web editor, so it does not yet cover ‘end-to-end’ user flows. 
-  - We are aiming to simulate all the actions a user would take, and things they would see, in a user flow.
-  - Please see Playwright or Cypress documentation for more examples.
-- [Current ‘test’ workflow definition](https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows)
-- [Playwright setup for Accessibility Testing on the p5js Documentation site - example of potential configuration for Playwright](https://github.com/processing/p5.js-website/pull/933)
-
+  <ul>
+    <li>
+      <a href="https://github.com/processing/p5.js-web-editor/blob/develop/client/index.integration.test.jsx">
+        Current frontend integration test
+      </a> - This current test is only a snapshot of the components on the web editor, so it does not yet cover ‘end-to-end’ user flows. Please see Playwright or Cypress documentation for examples.
+    </li>
+    <li>
+      <a href="https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows">
+        Current test workflow definitions
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/processing/p5.js-website/pull/933">
+        Playwright setup example (Accessibility Testing)
+      </a>
+    </li>
+  </ul>
 </details>
 
 ### Full Texture Support for `.mtl` Files
