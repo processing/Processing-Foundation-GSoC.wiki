@@ -109,13 +109,22 @@ These user flows will be defined by the mentee and mentor, but the definition wi
 * Mentor: Claire Peng (proposal review supported by Claudine Chen)
 * Size and Rating: 175H Medium
 
-Useful links:
-* [Current frontend ‘integration’ test](https://github.com/processing/p5.js-web-editor/blob/develop/client/index.integration.test.jsx) 
-  * This current test is only a snapshot of the components on the web editor, so it does not yet cover ‘end-to-end’ user flows. 
-  * We are aiming to simulate all the actions a user would take, and things they would see, in a user flow.
-  * Please see Playwright or Cypress documentation for more examples.
-* [Current ‘test’ workflow definition](https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows)
-* [Playwright setup for Accessibility Testing on the p5js Documentation site - example of potential configuration for Playwright](https://github.com/processing/p5.js-website/pull/933)
+
+
+<details>
+  <summary> 
+    <strong>Useful links:</strong
+  Some prior experience with Github Actions is not necessary, but preferred.
+  </summary>
+
+- [Current frontend ‘integration’ test](https://github.com/processing/p5.js-web-editor/blob/develop/client/index.integration.test.jsx) 
+  - This current test is only a snapshot of the components on the web editor, so it does not yet cover ‘end-to-end’ user flows. 
+  - We are aiming to simulate all the actions a user would take, and things they would see, in a user flow.
+  - Please see Playwright or Cypress documentation for more examples.
+- [Current ‘test’ workflow definition](https://github.com/processing/p5.js-web-editor/tree/develop/.github/workflows)
+- [Playwright setup for Accessibility Testing on the p5js Documentation site - example of potential configuration for Playwright](https://github.com/processing/p5.js-website/pull/933)
+
+</details>
 
 ### Full Texture Support for `.mtl` Files
 
