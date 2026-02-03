@@ -64,7 +64,7 @@ These user flows will be defined by the mentee and mentor, but the definition wi
     - User can log out
 </details>
 
-**Mentor:** Claire Peng (proposal review supported by Claudine Chen)
+**Mentor:** Claire Peng (proposal review supported by Claudine Chen)<br><br>
 **Size and Rating:** 175H Medium
 
 #### Skills/tech: 
