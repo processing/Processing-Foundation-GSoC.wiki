@@ -73,6 +73,9 @@ These user flows will be defined by the mentee and mentor, but the definition wi
 - Some prior experience with Github Actions is preferred but not necessary and will be learned during the project.
 - Interest or experience in product-management is preferred but not necessary and will be learned during the project.
 
+#### Further Info:
+- For further info, **please see the [project's section in the 2026 FAQ](https://github.com/processing/Processing-Foundation-GSoC/wiki/FAQs-(2026)#e2e-testing-for-the-p5js-web-editor)**
+
 **Mentor:** [Claire Peng](https://www.linkedin.com/in/pengclaire/) (proposal review supported by Claudine Chen)<br><br>
 **Size and Rating:** 175H Medium
 
