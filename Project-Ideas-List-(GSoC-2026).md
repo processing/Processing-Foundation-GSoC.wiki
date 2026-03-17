@@ -36,7 +36,7 @@ These ideas indicate important areas of work across [p5.js Web Editor](https://g
 Enable eyedropper debugging in the p5.js Web Editor, in or near the simplified console log pane. This project would require a design proposal, as well as a plan for iteration. It came up during discussion of the new p5.strands feature ([read more](https://beta.p5js.org/tutorials/intro-to-p5-strands/)), that it would be helpful to show the RGBA channel values, each in 0-1 range, when user hovers on any pixels in the canvas with the mouse. An eyedropper tool may be helpful for any type of sketch, but since it is especially important for shader programming, the focus would be on 0,1 range. It would be important to consider how to turn this debugging feature on or off to not interfere with the sketch; for example, you can review how injection is used currently by the Accessibility Settings in the editor. 
 
 * Expected Outcomes: Improve accessibility of shader programming education resources by surfacing the most foundational debugging tool - eyedropper - in a clear and easy to use place.
-* Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
+* Skills/tech: Familiarity with p5.strands as a user - be sure to include at least one p5.strands sketch in your application! JavaScript skills are required; experience with shader programming is a plus but not required.
 * Mentor: Diya Solanki (proposal review supported by Claudine Chen)
 * Size and Rating: 175H, Medium
 
